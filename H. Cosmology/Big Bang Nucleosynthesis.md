@@ -21,10 +21,10 @@ aliases:
 
 After the nucleon ($n$, $p$) production from gluon/quark plasma ($\sim 1 \; {\rm s}$ of the Big Bang), neutrons can use [[Beta Decay|beta decay]] and [[Electron Capture|electron capture]] through positron/electron and electron neutrinos interactions to create protons and vise versa.
 
-$$\begin{align}
+$$\begin{aligned}
 \mathrm{n}+\mathrm{e}^{+} &\rightleftharpoons \bar{\nu}_{\mathrm{e}}+\mathrm{p} \\
 \mathrm{n}+\nu_{\mathrm{e}} &\rightleftharpoons \mathrm{p}+\mathrm{e}^{-}
-\end{align}$$
+\end{aligned}$$
 
 At times much earlier than 1 sec, these reactions were fast and maintained the $n/p$ ratio close to 1:1. As the temperature dropped, the equilibrium shifted in favor of protons due to their slightly lower mass. The $n/p$ ratio smoothly decreased. These reactions continued until the decreasing temperature and density caused the reactions to become too slow, which occurred at about $T = 0.8 \,\pu{MeV}$ (time around 1 second). This is called the "freeze out" temperature.
 
@@ -62,14 +62,14 @@ This is the **Deuteron Bottleneck**, in which helium production is restricted in
 
 The fusion reactions are as follows, where deuteron is represented by $\ce{D} \equiv \ce{^{2}H}$...
 
-$$\begin{align}
+$$\begin{aligned}
 	\ce{p} + \ce{n} &\longrightarrow \ce{D} + \gamma \\
 	\ce{p} + \ce{D} &\longrightarrow \ce{^{3}He} + \gamma \\
 	\ce{D} + \ce{D} &\longrightarrow \ce{^{3}He} + \ce{n} \\
 	\ce{D} + \ce{D} &\longrightarrow \ce{^{3}He} + \ce{p} \\
 	\ce{^{3}He} + \ce{D} &\longrightarrow \ce{^{4}He} + \ce{n} \\
 	\ce{^{3}He} + \ce{D} &\longrightarrow \ce{^{4}He} + \ce{p} \\
-\end{align}$$
+\end{aligned}$$
 
 It takes universe $\sim 200 \; {\rm s}$ to finally became cool enough for [[Deuteron Fusion|deuteron fusion]] to efficiently take place, and then there was an immediate burst of nucleosynthesis as the new deuteron is immediately fused to create helium.
 

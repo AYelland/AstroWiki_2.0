@@ -22,10 +22,10 @@ This implies an incredibly fine tuning of the universe at early times to be incr
 > 
 > Using that $\Omega(z) = \rho(z) / \rho_{\rm c}(z)$ and the definition of the [[Friedmann Equation#Critical Density|critical density]], this can be written (using $\rho(z)\propto a^{-3}$) as...
 > 
-> $$\begin{align}
+> $$\begin{aligned}
 > \rho(z) \left( \frac{\rho_{c}(z)}{\rho(z)} - 1 \right) a^{2} &= \text{const} \hspace{1cm} \Rightarrow \hspace{1cm} 
 > \Omega^{-1} - 1 \propto a
-> \end{align}$$
+> \end{aligned}$$
 > 
 > Today ($a=1$), we observe a flat universe with $\Omega \simeq 1$. 
 > 

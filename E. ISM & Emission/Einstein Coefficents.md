@@ -56,7 +56,7 @@ $$
 In thermal equilibrium, the rate of transitions from ($1 \to 2$) should be equal to the rate of transitions ($2 \to 1$). Meaning, if we look specifically at a single energy level, the total inflow and outflow of particles should be equal to zero.
 
 $$
-\begin{align}
+\begin{aligned}
 	(\text{Transitions } \uparrow)_{12} +(\text{Transitions } \downarrow)_{21} &= 0 \\
 	\\
 	\left[ \left( \frac{\mathrm{d} n_{1}}{\mathrm{d} t} \right)_{\rm absorption} \right] + \left[ \left( \frac{\mathrm{d} n_{1}}{\mathrm{d} t} \right)_{\rm spontaneous} + \left( \frac{\mathrm{d} n_{1}}{\mathrm{d} t} \right)_{\rm stimulated} \right]&= 0 \\
@@ -65,7 +65,7 @@ $$
 	\\
 	n_{2} \Big[ A_{21}  + B_{21} J_{\nu} \Big] &= n_{1} \Big[ B_{12} J_{\nu} \Big] \\
 	\frac{n_{2}}{n_{1}} &= \frac{B_{12} J_{\nu}}{A_{21} + B_{21} J_{\nu}}
-\end{align}
+\end{aligned}
 $$
 
 From the [[Statistical Mechanics#Maxwell-Boltzmann|Maxwell-Boltzmann]] distribution, we can re-express the ratio number densities ($n_{i}$) in terms of the energy ($E_{i}$) and the degeneracy ($g_{i}$) of the states.

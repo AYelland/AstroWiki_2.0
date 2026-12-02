@@ -13,3 +13,8 @@ aliases:
 *(Modified from "HKT, Stellar Interiors, 2nd Edition, pg. 52" by A. Yelland)*
 
 ![[massCutDiagram_modified.png|align:center]]
+
+## A Different Mass Cut Diagram...
+*(https://ui.adsabs.harvard.edu/abs/2014PASA...31...30K/abstract)*
+
+![[nucleosynthesis_by_mass.png]]

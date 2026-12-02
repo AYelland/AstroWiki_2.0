@@ -29,12 +29,12 @@ Here, the bars and angular brackets refer to the average values and integrals ov
 > 
 > We can then ask ourselves *"What is the probability ($\mathrm{d} P$) that we find two galaxies in volumes ($\mathrm{d} V_{1}$, $\mathrm{d} V_{2}$) separated by a distance ($\vec{r}$), with an average number density $(n_{\rm gal})$?"*
 > 
-> $$\begin{align}
+> $$\begin{aligned}
 > 	\mathrm{d} P_{\rm real} = \mathrm{d} P_{1} \cdot \mathrm{d} P_{2} &= \left( n_{\rm gal} \cdot \frac{\rho(\vec{x})}{\bar{\rho}} \cdot \mathrm{d} V_{1} \right) \cdot \left( n_{\rm gal} \cdot \frac{\rho(\vec{x}+\vec{r})}{\bar{\rho}} \cdot \mathrm{d} V_{2} \right) \\
 > 	&= n_{\rm gal}^{2} \bigg[ \left( 1 + \delta(\vec{x}) \right) \left( 1 + \delta(\vec{x}+\vec{r}) \right) \bigg] \; \mathrm{d} V_{1} \; \mathrm{d} V_{2} \\
 > 	&= n_{\rm gal}^{2} \bigg[ 1 + \underbrace{\delta(\vec{x})}_{\approx \, 0} + \underbrace{\delta(\vec{x}+\vec{r})}_{\approx \, 0} + \underbrace{\delta(\vec{x}) \delta(\vec{x}+\vec{r})}_{\approx \, \xi(\vec{r})} \bigg] \; \mathrm{d} V_{1} \; \mathrm{d} V_{2} \\
 > 	&= n_{\rm gal}^{2} \bigg[ 1 + \xi(\vec{r}) \bigg] \; \mathrm{d} V_{1} \; \mathrm{d} V_{2}
-> \end{align}$$
+> \end{aligned}$$
 > 
 > where $\delta(\vec{x})$ and $\delta(\vec{x}+\vec{r})$ are zero on average, and $\xi(\vec{r})$ is the *two-point correlation function* related to the primordial power spectrum. For galaxies, it is the Fourier Transform of the galaxy power spectrum.
 > $$\xi_{\rm gal} (\vec{r}) = \frac{V}{(2 \pi)^{3}} \int P(k) \, e^{i \vec{k} \cdot \vec{r}} \, \mathrm{d}^{3} \vec{k}$$

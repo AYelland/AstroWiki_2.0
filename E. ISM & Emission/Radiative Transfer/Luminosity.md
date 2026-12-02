@@ -66,12 +66,12 @@ When a star exceeds the Eddington luminosity, it develops very intense, radiatio
 > \frac{\mathrm{d} P_{\rm grav}}{\mathrm{d} r} = - \frac{G M \rho}{r^{2}} \hspace{2cm} \frac{\mathrm{d} P_{\rm rad}}{\mathrm{d} r} = - \frac{\rho \, \kappa}{c} \, F_{\rm rad}  = - \frac{\rho \, \kappa}{c} \, \left(\frac{L}{4 \pi r^{2}}\right)
 > $$
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	\frac{\mathrm{d} P_{\rm rad}}{\mathrm{d} r} &= \frac{\mathrm{d} P_{\rm grav}}{\mathrm{d} r} \\
 > 	- \frac{\rho \, \kappa}{c} \, \left(\frac{L}{4 \pi r^{2}}\right) &= - \frac{G M \rho}{r^{2}} \\
 > 	L &= 4 \pi r^{2} \left(\frac{G M \rho}{r^{2}}\right) \left(\frac{c}{\rho \, \kappa}\right) \\
 > 	L &= \left(\frac{4 \pi G M c}{\kappa}\right) \\
-> \end{align}
+> \end{aligned}
 > $$
 > 
 > Converting to [[Sun|solar]] units, we define the **Eddington Luminosity**.

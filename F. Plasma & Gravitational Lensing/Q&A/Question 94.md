@@ -55,13 +55,13 @@ $$\left( \omega^{2} - k_{\parallel}^{2} \, v_{\rm A}^{2} \right) \times \left( \
 There are two versions of magnetosonic waves that represent the other two normal modes that satisfy the second part of the dispersion relation.
 
 $$
-\begin{align}
+\begin{aligned}
 	&\left( \dots \right) \times \left( \omega^{4} - k^{2} \left( c_{\rm s}^{2} + v_{\rm A}^{2} \right) \, \omega^{2} + k^{2} \, k_{\parallel}^{2} \, c_{\rm s}^{2} \, v_{\rm A}^{2} \right) = 0 \\
 	\\
 	&\hspace{1cm} \Rightarrow \hspace{1cm}\omega^{2} = \frac{1}{2} \left(  k^{2} \left( c_{\rm s}^{2} + v_{\rm A}^{2} \right) \pm \sqrt{k^{4} \left( c_{\rm s}^{2} + v_{\rm A}^{2} \right)^{2} - 4 k^{2} \, k_{\parallel}^{2} \, v_{\rm A}^{2} \, c_{\rm s}^{2}  } \; \right) \\
 	\\
 	&\hspace{1cm} \Rightarrow \hspace{1cm} \underbrace{\vec{v}_{\rm ph,\ \pm}^{\ 2} = \frac{\omega^{2}}{k^{2}} = \frac{1}{2} \left( \left( c_{\rm s}^{2} + v_{\rm A}^{2} \right) \pm \sqrt{\left( c_{\rm s}^{2} + v_{\rm A}^{2} \right)^{2} - 4 v_{\rm A}^{2} c_{\rm s}^{2} \cos^{2} \theta } \; \right)\; \hat{k}}_{\text{phase velocity}} 
-\end{align}
+\end{aligned}
 $$
 
 - **Fast Magnetosonic** ($\vec{v}_{\rm ph,\ +}$) - when plasma pressure and magnetic field are in phase

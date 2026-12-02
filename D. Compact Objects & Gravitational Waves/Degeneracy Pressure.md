@@ -59,12 +59,12 @@ $$
 This maximum momentum can be found by integrating the total number fermions over accessible momentum range.
 
 $$
-\begin{align}
+\begin{aligned}
 N_{\rm s} = \bar{n}_{s} \; \mathrm{d}^{3} x = \mathrm{d}^{3} x \int_{0}^{p_{\rm F}} &\left(\frac{8 \pi p^{2}}{h^{3}}\right) \; \mathrm{d} p = \left(\frac{8 \pi p_{\rm F}^{3}}{3 h^{3}}\right) \mathrm{d}^{3} x \\
 \\
 &\Downarrow \\
 \\
-\end{align}
+\end{aligned}
 $$
 $$\boxed{ \; p_{\rm F} = \left(\frac{3 \bar{n}_{\rm s} h^{3}}{8 \pi}\right)^{1/3} = \left( 3 \pi^{2} \hbar^{3} \bar{n}_{\rm s} \right)^{1/3} \; } \hspace{1cm} \textcolor{gray}{s \equiv {\rm particle\ species}}$$
 
@@ -76,14 +76,14 @@ $$E_{\rm F} = \frac{p_{\rm F}^{2}}{2 m_{\rm s}} \hspace{1cm} \Rightarrow \hspace
 Using the **Fermi Momentum** (defined above), we can now calculate the degeneracy pressure for completely degenerate fermion gas. In a *non-relativistic limit*, we take $v = p/m_{\rm s}$.
 
 $$
-\begin{align}
+\begin{aligned}
 	P_{\rm deg} &= \frac{1}{3} \int p \, v \,f(p) \; \mathrm{d}^{3} p \\ 
 	&= \frac{1}{3} \int_{0}^{p_{\rm F}} p \left(\frac{p}{m_{\rm s}}\right)^{2} \left(\frac{8 \pi p^{2}}{h^{3}}\right) \; \mathrm{d} p \\
 	&= \frac{8 \pi}{3 h^{3} m_{\rm s}} \int_{0}^{p_{\rm F}} p^{4} \; \mathrm{d} p \\
 	&= \frac{8 \pi}{15 h^{3} m_{\rm s}} p_{\rm F}^{5} \\
 	&= \frac{8 \pi}{15 h^{3} m_{\rm s}} \left(\frac{3 \bar{n}_{\rm s} h^{3}}{8 \pi}\right)^{5/3} \\
 	&= \frac{1}{20} \left(\frac{3}{\pi}\right)^{2/3} \left(\frac{h^{2}}{m_{\rm s}}\right) \, \bar{n}_{\rm s}^{5/3} \hspace{1cm} \Rightarrow \hspace{1cm} P_{\rm deg} \propto \bar{n}_{\rm s}^{5/3}
-\end{align}
+\end{aligned}
 $$
 Going a step further, we can express this in terms of total mass density ($\rho$) using the [[Mean Molecular Weight|mean molecular weight]] ($\mu_{\rm s}$) of our fermion species (WD - electrons, NS - neutrons).
 
@@ -98,14 +98,14 @@ This is a [[Polytropes|polytrope]] expression with the adiabatic index of $\gamm
 Using the **Fermi Momentum** (defined above), we can now calculate the degeneracy pressure for completely degenerate fermion gas. In a *ultra-relativistic limit*, we take $v = c$.
 
 $$
-\begin{align}
+\begin{aligned}
 	P_{\rm deg} &= \frac{1}{3} \int p \, v \,f(p) \; \mathrm{d}^{3} p \\ 
 	&= \frac{1}{3} \int_{0}^{p_{\rm F}} p \,c \left(\frac{8 \pi p^{2}}{h^{3}}\right) \; \mathrm{d} p \\
 	&= \frac{8 \pi c}{3 h^{3}} \int_{0}^{p_{\rm F}} p^{3} \; \mathrm{d} p \\
 	&= \frac{2 \pi c}{3 h^{3}} p_{\rm F}^{4} \\
 	&= \frac{2 \pi c}{3 h^{3}} \left(\frac{3 \bar{n}_{\rm s} h^{3}}{8 \pi}\right)^{4/3} \\
 	&= \frac{1}{8} \left(\frac{3}{\pi}\right)^{1/3} (h c) \, \bar{n}_{\rm s}^{4/3} \hspace{1cm} \Rightarrow \hspace{1cm} P_{\rm deg} \propto \bar{n}_{\rm s}^{4/3}
-\end{align}
+\end{aligned}
 $$
 Going a step further, we can express this in terms of total mass density ($\rho$) using the [[Mean Molecular Weight|mean molecular weight]] ($\mu_{\rm s}$) of our fermion species (WD - electrons, NS - neutrons).
 

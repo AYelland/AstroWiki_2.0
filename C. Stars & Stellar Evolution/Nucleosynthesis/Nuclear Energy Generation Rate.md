@@ -48,11 +48,11 @@ $$
 
 ...we can integrate over the [[Statistical Mechanics#Maxwell-Boltzmann|Maxwell]] distribution for average of all relative velocities.
 $$
-\begin{align}
+\begin{aligned}
 	\langle \sigma v \rangle &= \int_{0}^{\infty} \sigma(E) \, v(E) \, f(E) \; \mathrm{d} E \\
 	&= \int_{0}^{\infty} \left[ \frac{S(E)}{E} \; e^{- \frac{b}{\sqrt{E}}} \right] \, \left[ \frac{2 E}{\mu} \right]^{1/2} \, \left[ \left(\frac{4 \beta^{3} E}{\pi}\right)^{1/2} e^{- \beta E} \right] \; \mathrm{d} E \\
 	&= \sqrt{\frac{8}{\pi \mu (k_{\rm B} T)^{3}}} \int_{0}^{\infty} S(E) \; \underbrace{e^{-E/k_{\rm B} T}}_{\rm decaying} \, \underbrace{e^{- b/\sqrt{E}}}_{\rm growing} \; \mathrm{d} E \\
-\end{align}
+\end{aligned}
 $$
 In this integral, the only significant contribution is near the "Gamow Peak" due to the product of decaying and growing exponentials.
 
@@ -61,10 +61,10 @@ In this integral, the only significant contribution is near the "Gamow Peak" due
 Therefore, the only negligible range is near $E=E_{0}$ ($E_{0} \gg k_{B} T$) such that we can take $S(E) \simeq S(E_{0})$ and pull it out of the integral.
 
 $$
-\begin{align}
+\begin{aligned}
 	\langle \sigma v \rangle &= \sqrt{\frac{8}{\pi \mu (k_{\rm B} T)^{3}}} \int_{0}^{\infty} S(E) \; e^{-E/k_{\rm B} T} \, e^{- b/\sqrt{E}} \; \mathrm{d} E \\
 	&= \sqrt{\frac{8}{\pi \mu (k_{\rm B} T)^{3}}} \, S(E_{0}) \;\underbrace{\int_{0}^{\infty} e^{-E/k_{\rm B} T} \, e^{- b/\sqrt{E}} \; \mathrm{d} E}_{I \, \equiv \, \text{integrand}}
-\end{align}
+\end{aligned}
 $$
 
 The maximum of this integrand occurs at the effective mean energy ($E_{0}$) for fusion reactions at temperature $T$.
@@ -82,11 +82,11 @@ $$I_{\rm max} = I(E_{0}) = e^{-3 E_{0} / k_{\rm B} T} \textcolor{gray}{\; = e^{-
 
 Approximating this distribution as a Gaussian, we can solve this integral by...
 $$
-\begin{align}
+\begin{aligned}
 	\int_{0}^{\infty} \left[ e^{-E/k_{\rm B} T} \, e^{- b/\sqrt{E}} \right] \; \mathrm{d} E \; &\simeq \int_{0}^{\infty} I_{\rm max} \exp \left[ - \left(\frac{E - E_{0}}{\Delta E_{0} / 2}\right)^{2} \right] \; \mathrm{d} E \\
 	&= I_{\rm max} \int_{0}^{\infty} \exp \left[ - \left(\frac{E - E_{0}}{\Delta E_{0} / 2}\right)^{2} \right] \; \mathrm{d} E \\
 	&= I_{\rm max} \left( \sqrt{\frac{\pi}{4}} \, \Delta E_{0} \right) \textcolor{gray}{\hspace{1cm} \text{where} \hspace{1cm} \Delta E_{0} = 4 \sqrt{\frac{E_{0} k_{\rm B} T}{3}}}
-\end{align}
+\end{aligned}
 $$
 $$\Downarrow$$
 $$\langle \sigma v \rangle = \sqrt{\frac{2}{\mu}} \left(\frac{\Delta E_{0}}{ (k_{\rm B} T)^{3/2}}\right) \; S(E_{0}) \; \exp \left( - \frac{3 E_{0}}{k_{\rm B} T} \right)$$

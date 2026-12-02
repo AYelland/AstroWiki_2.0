@@ -47,12 +47,12 @@ $$\tan \theta \approx \theta = \frac{R_{\rm moon}}{D_{\rm EM} - R_{\oplus}}$$
 ...to get the lunar radius in terms of the earth radius.
 
 $$
-\begin{align}
+\begin{aligned}
 	2 R_{\oplus} &= 2 R_{\rm umbral} + 2 D_{\rm EM} \tan \theta \\
 	R_{\oplus} &= R_{\rm umbral} + D_{\rm EM} \tan \theta \\
 	R_{\oplus} &= \left( f \cdot R_{\rm moon} \right) + \left( R_{\oplus} + \frac{R_{\rm moon}}{\theta} \right) \left( \theta \right) \hspace{1cm} \Rightarrow \hspace{1cm}
 	R_{\rm moon} \approx \left(\frac{1 - \theta}{1 + f}\right) R_{\oplus}
-\end{align}
+\end{aligned}
 $$
 
 From here, we can immediately get the earth-moon distance.

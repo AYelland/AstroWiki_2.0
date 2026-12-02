@@ -225,14 +225,14 @@ The approximate distance between a single proton and single electron in a hydrog
 $$
 a_{0} = \frac{4 \pi \epsilon_{0} \hbar^{2}}{m_{\rm e} e^{2}} = \frac{\hbar}{m_{\rm e} \alpha c}
 \hspace{1cm} \text{where} \hspace{1cm} \left\{ \hspace{0.2cm}
-\begin{align}
+\begin{aligned}
 	\epsilon_{0} &\equiv \text{permittivity of free space} \\
 	\hbar &\equiv \text{reduced Planck constant} \\
 	m_{\rm e} &\equiv \text{mass of an electron} \\
 	e &\equiv \text{elementary charge} \\
 	c &\equiv \text{speed of light in vacuum} \\
 	\alpha &\equiv \text{fine-structure constant} = \frac{v}{c} \approx \frac{1}{137}
-\end{align}
+\end{aligned}
 \right.
 $$
 

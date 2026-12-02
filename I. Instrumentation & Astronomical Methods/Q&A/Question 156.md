@@ -34,7 +34,9 @@ We can now look at how the source photon rate ($R_{\rm s}$), the background phot
 
 - **Source Photon Rate ($R_{\rm s}$):** defined similar to a power/luminosity, but using the source photon *number* flux ($F_{\rm s}$, counts per area per time) and $f$ is the optical throughput (unitless). $$R_{\rm s} = \left(\frac{\text{\# of source photons}}{\rm exposure\ time}\right) = \frac{\mathrm{d} N_{\rm s}}{\mathrm{d} t} = f F_{\rm s} \left(\left(\tfrac{D}{2}\right)^{2} \right) \quad \propto D^{2}$$
 - **Background Photon Rate ($R_{\rm b}$):** defined similar to the source photon rate, but uses the background photon *number* flux ($F_{\rm b}$, counts per area per time) and $f$ is the optical throughput (unitless). $$R_{\rm b} = \left(\frac{\text{\# of background photons}}{\rm exposure\ time}\right) = \frac{\mathrm{d} N_{\rm b}}{\mathrm{d} t} = f F_{\rm b} \left( \pi \left(\tfrac{D}{2}\right)^{2} \right) \quad \propto D^{2}$$
-- **Pixel Coverage ($n$):** if our seeing is diffraction-limited, then the point=spread function (PSF) and the associated number of pixels covered the by the background and source drops off with respect to $\theta^{2} \implies n \propto D^{-2}$.  ![[snr_skynoise.png|align:center|200]] $$\theta_{1} \to \theta_{2} \hspace{1cm} \Rightarrow \hspace{1cm} n \propto \frac{1}{D^{2}}$$
+- **Pixel Coverage ($n$):** if our seeing is diffraction-limited, then the point=spread function (PSF) and the associated number of pixels covered the by the background and source drops off with respect to $\theta^{2} \implies n \propto D^{-2}$. $$\theta_{1} \to \theta_{2} \hspace{1cm} \Rightarrow \hspace{1cm} n \propto \frac{1}{D^{2}}$$
+![[snr_skynoise.png|align:center|200]]
+
 
 Bring these three contributions together, we see that the diffraction limitation cancels with the $D^{2}$ scaling of background photon rate ($R_{\rm b}$), such that our ${\rm SNR}$ scales with...
 

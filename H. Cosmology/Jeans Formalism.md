@@ -257,10 +257,10 @@ The frequency/wavelength of this perturbation wave will determine whether the sy
 > This allows us to define the **Jeans Stability Criteria** through the radius and mass of the gas cloud, and determine whether it will collapse or expand.
 > 
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	\left\{ \; M > M_{\rm J} \; , \; R > \lambda_{\rm J} \; \right\} &\hspace{1cm} \Rightarrow \hspace{1cm} \text{Gravitational Collapse} \\
 > 	\left\{ \; M < M_{\rm J} \; , \; R < \lambda_{\rm J} \; \right\} &\hspace{1cm} \Rightarrow \hspace{1cm} \text{Expansion}
-> \end{align}
+> \end{aligned}
 > $$
 ^jeans-virial-theorem
 

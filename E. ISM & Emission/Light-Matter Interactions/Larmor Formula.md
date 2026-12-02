@@ -51,12 +51,12 @@ By convention, we re-express the power in terms of the [[Thomson Scattering#^cro
 
 $$\sigma_{T} = \frac{8 \pi}{3} \left( \frac{1}{4 \pi \epsilon_{0}} \frac{e^{2}}{m c^{2}} \right)^{2} \hspace{2.5cm} U_{\rm B} = \frac{B^{2}}{2 \mu_{0}}$$
 
-$$\begin{align}
+$$\begin{aligned}
 	P &= \left(\frac{e^{2}}{6 \pi \epsilon_{0} c^{3}}\right) \left(\frac{e B}{m c}\right)^{2} \, \gamma^{2} v^{2} \sin^{2} \alpha \\
 	P &= \left(\frac{e^{2}}{6 \pi \epsilon_{0} c^{3}}\right) \left(\frac{e}{m c}\right)^{2} \left(\frac{B^{2}}{2 
 	\mu_{0}}\right) (2 \mu_{0}) \, \gamma^{2} (\beta c)^{2} \sin^{2} \alpha \\
 	P &= \left(\frac{2 \mu_{0} e^{4}}{6 \pi \epsilon_{0} m^{2} c^{5}}\right) U_{\rm B} \, \gamma^{2} \beta^{2} \, c^{2} \sin^{2} \alpha \\
 	P &= \left( \frac{8 \pi}{3} \left(\frac{e^{4}}{16 \pi^{2} \epsilon_{0}^{2} m^{2} c^{6}}\right) \right) \, 2 \, U_{\rm B} \, \gamma^{2} \beta^{2} \, c \sin^{2} \alpha \hspace{1cm} \textcolor{gray}{\left[ \; c^{2} = \frac{1}{\epsilon_{0} \mu_{0}} \; \right]} \\
 	P &= \underbrace{\left( \frac{8 \pi}{3} \left(\frac{e^{2}}{4 \pi \epsilon_{0} m c^{3}}\right)^{2} \right)}_{\sigma_{\rm T}} \, 2 \, U_{\rm B} \, \gamma^{2} \beta^{2} \, c \sin^{2} \alpha
-\end{align}$$
+\end{aligned}$$
 $$P = 2 \, \sigma_{\rm T} \, \beta^{2} \, \gamma^{2} \, c \, U_{\rm B} \, \sin^{2} \alpha \hspace{1cm} \Rightarrow \hspace{1cm} \boxed{ \; \left\langle P \right\rangle = \frac{4}{3} \, \sigma_{\rm T} \, \beta^{2} \, \gamma^{2} \, c \, U_{\rm B}  \; }$$

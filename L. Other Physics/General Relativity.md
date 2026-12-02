@@ -19,12 +19,12 @@ $$
 $$
 
 ...where $R_S = \frac{2GM}{c^2}$ is the **Schwarzschild radius** and we use the so-called "Schwarzschild coordinates"  
-$$\begin{align}
+$$\begin{aligned}
 t &\in (-\infty,\infty) \\
 r &\in (0,\infty) \\
 \theta &\in (0,\pi) \\
 \varphi &\in (0,2\pi) \\
-\end{align}$$
+\end{aligned}$$
 
 ## Kerr Metric
 

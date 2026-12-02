@@ -1162,7 +1162,7 @@ Here are the [[168 Questions.pdf|168 Questions]] in the PDF format.
 ### Question 116
 
 > [!question] Question
-> A globular cluster at a distance of 10 kpc, containing 106 stars, subtends an angle of 1/3 arcminute. Estimate the velocity dispersion among its stars.
+> A globular cluster at a distance of 10 kpc, containing $10^{6}$ stars, subtends an angle of 1/3 arcminute. Estimate the velocity dispersion among its stars.
 > 
 > > [!answer]-
 > > 
@@ -1565,7 +1565,7 @@ Here are the [[168 Questions.pdf|168 Questions]] in the PDF format.
 ### Question 156
 
 > [!question] Question
-> What is the diffraction limit for a telescope? Why does the signal-to-noise ratio scale like D^4 for diffraction limited imaging on ground-based telescopes with diameter D at IR wavelengths?
+> What is the diffraction limit for a telescope? Why does the signal-to-noise ratio scale like $D^{4}$ for diffraction limited imaging on ground-based telescopes with diameter $D$ at IR wavelengths?
 > 
 > > [!answer]-
 > > 

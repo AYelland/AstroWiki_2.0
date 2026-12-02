@@ -144,7 +144,7 @@ The **Subgiant Branch** is the phase in stellar evolution after [[#Main Sequence
 
 **What happens when the hydrogen fuel is exhausted in the core?**
 - The star accumulates an inert helium core, not undergoing helium fusion ($\varepsilon_{\rm m} = 0$).
-	- The helium core is *isothermal* (seen from [[Stellar Structure|stellar structure equations]] of the core) $$\left\{ \begin{align} &\frac{\mathrm{d} L}{\mathrm{d} r} = 4 \pi \rho r^{2} \varepsilon_{\rm m} = 0 \\ &\quad L(r=0) = 0 \end{align} \right\} \quad + \quad \left\{ \frac{\mathrm{d} T}{\mathrm{d} r} = - \frac{3 \kappa_{\rm R} \rho L(r)}{16 \pi a c T^{3} r^{2}} = 0 \right\} \hspace{1cm} \Rightarrow \hspace{1cm} T = \text{constant}$$
+	- The helium core is *isothermal* (seen from [[Stellar Structure|stellar structure equations]] of the core) $$\left\{ \begin{aligned} &\frac{\mathrm{d} L}{\mathrm{d} r} = 4 \pi \rho r^{2} \varepsilon_{\rm m} = 0 \\ &\quad L(r=0) = 0 \end{aligned} \right\} \quad + \quad \left\{ \frac{\mathrm{d} T}{\mathrm{d} r} = - \frac{3 \kappa_{\rm R} \rho L(r)}{16 \pi a c T^{3} r^{2}} = 0 \right\} \hspace{1cm} \Rightarrow \hspace{1cm} T = \text{constant}$$
 - Core surrounded by thick hydrogen-rich envelope.
 - At the bottom of the envelope, there is a hydrogen burning shell continuing deposit helium ash into core. 
 	- This thermal pressure is enough to sustain the star and maintain equilibrium.

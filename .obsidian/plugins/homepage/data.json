@@ -1,8 +1,8 @@
 {
-  "version": 3,
+  "version": 5,
   "homepages": {
     "Main Homepage": {
-      "value": "AstroWiki Homepage",
+      "value": "AstroWiki Homepage.md",
       "kind": "File",
       "openOnStartup": true,
       "openMode": "Replace all open notes",

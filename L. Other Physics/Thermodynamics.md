@@ -82,12 +82,12 @@ $$S(T = 0 \; {\rm K}) = 0$$
 
 > [!key-idea] Thermodynamic Identities
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	&\textbf{Total Energy ($U$):} &\hspace{1cm} \mathrm{d} U &= T \, \mathrm{d} S + J \, \mathrm{d} x \\
 > 	&\textbf{Enthalpy Energy ($H$):} &\hspace{1cm} \mathrm{d} H &= T \, \mathrm{d} S - x \, \mathrm{d} J \\
 > 	&\textbf{Helmholtz Energy ($F$):} &\hspace{1cm} \mathrm{d} F &= - S \, \mathrm{d} T + J \, \mathrm{d} x \\
 > 	&\textbf{Gibbs Energy ($G$):} &\hspace{1cm} \mathrm{d} G &= - S \, \mathrm{d} T - x \, \mathrm{d} J 
-> \end{align}
+> \end{aligned}
 > $$
 ^thermoIDs
 
@@ -166,12 +166,12 @@ $$
 > $$
 > This directly yield the **Maxwell Equations**, by reading each line...
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	\left( \frac{\partial T}{\partial x} \right)_{S} &= \left( \frac{\partial J}{\partial S} \right)_{x} \\
 > 	\left( \frac{\partial J}{\partial T} \right)_{x} &= - \left( \frac{\partial S}{\partial x} \right)_{T} \\
 > 	\left( \frac{\partial T}{\partial J} \right)_{S} &= - \left( \frac{\partial x}{\partial S} \right)_{J} \\
 > 	\left( \frac{\partial x}{\partial T} \right)_{J} &= \left( \frac{\partial S}{\partial J} \right)_{T}
-> \end{align}
+> \end{aligned}
 > $$
 
 ## The Magic Square

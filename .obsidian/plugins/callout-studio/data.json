@@ -1,0 +1,2231 @@
+{
+  "callouts": [
+    {
+      "builtIn": true,
+      "colorDark": "#ababab",
+      "colorLight": "#898989",
+      "defaultFolded": false,
+      "displayName": "Note",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "paperclip"
+      },
+      "id": "note",
+      "paletteId": "cp-mx6lfs19-lij3b0",
+      "source": "builtin",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#29a805",
+      "colorLight": "#259705",
+      "defaultFolded": false,
+      "displayName": "Key idea",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "key-round"
+      },
+      "id": "key-idea",
+      "paletteId": "cp-mx6lfs18-zjidyw",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#b92acc",
+      "colorLight": "#ad04c3",
+      "defaultFolded": false,
+      "displayName": "Space",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "stars"
+      },
+      "id": "space",
+      "paletteId": "cp-mx6lfs18-7jcp26",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#b94f4f",
+      "colorLight": "#9b0303",
+      "defaultFolded": false,
+      "displayName": "Instrumentation",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "satellite"
+      },
+      "id": "instrumentation",
+      "paletteId": "cp-mx6lfs19-etzsh9",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#ababab",
+      "colorLight": "#898989",
+      "defaultFolded": false,
+      "displayName": "Image",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "bar-chart-horizontal-big"
+      },
+      "id": "image",
+      "paletteId": "cp-mx6lfs19-lij3b0",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#dd08b6",
+      "colorLight": "#dd08b6",
+      "defaultFolded": false,
+      "displayName": "Cian",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "bug"
+      },
+      "id": "cian",
+      "paletteId": "cp-mx6lfs19-eiv4ej",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#dd0808",
+      "colorLight": "#dd0808",
+      "defaultFolded": false,
+      "displayName": "Today",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "calendar"
+      },
+      "id": "today",
+      "paletteId": "cp-mx6lfs19-yg8gp1",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#ffae00",
+      "colorLight": "#b37a00",
+      "defaultFolded": false,
+      "displayName": "Sun",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "sun"
+      },
+      "id": "sun",
+      "paletteId": "cp-mx6lfs19-l1j4l2",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#08dd0c",
+      "colorLight": "#069b08",
+      "defaultFolded": false,
+      "displayName": "Atom",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "atom"
+      },
+      "id": "atom",
+      "paletteId": "cp-mx6lfs19-hyrl8p",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#dd0808",
+      "colorLight": "#dd0808",
+      "defaultFolded": false,
+      "displayName": "Temperature",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "thermometer"
+      },
+      "id": "temperature",
+      "paletteId": "cp-mx6lfs19-yg8gp1",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#666666",
+      "colorLight": "#000000",
+      "defaultFolded": false,
+      "displayName": "Derivation",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "calculator"
+      },
+      "id": "derivation",
+      "paletteId": "cp-mx6lfs1a-bafd14",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#0d8486",
+      "colorLight": "#007d80",
+      "defaultFolded": false,
+      "displayName": "Measure",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil-ruler"
+      },
+      "id": "measure",
+      "paletteId": "cp-mx6lfs1a-zvhtkt",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#70ce12",
+      "colorLight": "#549b0e",
+      "defaultFolded": false,
+      "displayName": "Math",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "pencil-ruler"
+      },
+      "id": "math",
+      "paletteId": "cp-mx6lfs1a-t4dlio",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#dd088f",
+      "colorLight": "#dd088f",
+      "defaultFolded": false,
+      "displayName": "Spectra",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "line-chart"
+      },
+      "id": "spectra",
+      "paletteId": "cp-mx6lfs1a-5lc448",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#73a636",
+      "colorLight": "#628d2e",
+      "defaultFolded": false,
+      "displayName": "Catalog",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "clipboard-list"
+      },
+      "id": "catalog",
+      "paletteId": "cp-mx6lfs1a-m47ij6",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#4e94e4",
+      "colorLight": "#4685cd",
+      "defaultFolded": false,
+      "displayName": "Bonus",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "candy"
+      },
+      "id": "bonus",
+      "paletteId": "cp-mx6lfs1a-1a7foj",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#a880d0",
+      "colorLight": "#9308dd",
+      "defaultFolded": false,
+      "displayName": "Key points",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "book-marked"
+      },
+      "id": "key points",
+      "paletteId": "cp-mx6lfs1b-oaguvn",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "builtIn": false,
+      "colorDark": "#b314df",
+      "colorLight": "#af08dd",
+      "defaultFolded": false,
+      "displayName": "Takeaway",
+      "foldable": true,
+      "icon": {
+        "type": "lucide",
+        "value": "book-marked"
+      },
+      "id": "takeaway",
+      "paletteId": "cp-mx6lfs1b-s6ayx9",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    },
+    {
+      "bgColorDark": "#253240",
+      "bgColorLight": "#dfecfa",
+      "builtIn": false,
+      "colorDark": "#4e94e4",
+      "colorLight": "#4685cd",
+      "customized": true,
+      "defaultFolded": false,
+      "displayName": "Answer",
+      "foldable": false,
+      "icon": {
+        "type": "lucide",
+        "value": "lucide-book-a"
+      },
+      "id": "answer",
+      "paletteId": "cp-mx6lfs1a-1a7foj",
+      "source": "user",
+      "textColorDark": "#e0e0e0",
+      "textColorLight": "#1a1a1a"
+    }
+  ],
+  "settings": {
+    "autocomplete": {
+      "enabled": true
+    },
+    "competitorImportBannerHandled": true,
+    "contextMenu": {
+      "enabled": true,
+      "items": {
+        "heading": [
+          {
+            "enabled": true,
+            "id": "cutSection"
+          },
+          {
+            "enabled": true,
+            "id": "copySection"
+          },
+          {
+            "enabled": true,
+            "id": "deleteSection"
+          },
+          {
+            "enabled": true,
+            "id": "edit"
+          },
+          {
+            "enabled": true,
+            "id": "openSettings"
+          }
+        ],
+        "inline": [
+          {
+            "enabled": true,
+            "id": "edit"
+          },
+          {
+            "enabled": true,
+            "id": "openSettings"
+          }
+        ],
+        "regular": [
+          {
+            "enabled": true,
+            "id": "copyMarkdown"
+          },
+          {
+            "enabled": true,
+            "id": "foldDefaults"
+          },
+          {
+            "enabled": true,
+            "id": "edit"
+          },
+          {
+            "enabled": true,
+            "id": "openSettings"
+          }
+        ]
+      }
+    },
+    "customCommands": [],
+    "customPalettes": [
+      {
+        "bgColorDark": "#1e3518",
+        "bgColorLight": "#d8efd2",
+        "colorDark": "#29a805",
+        "colorLight": "#259705",
+        "id": "cp-mx6lfs18-zjidyw",
+        "name": "Lime",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#36183a",
+        "bgColorLight": "#f0d2f4",
+        "colorDark": "#b92acc",
+        "colorLight": "#ad04c3",
+        "id": "cp-mx6lfs18-7jcp26",
+        "name": "Purple 2",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#331818",
+        "bgColorLight": "#edd2d2",
+        "colorDark": "#b94f4f",
+        "colorLight": "#9b0303",
+        "id": "cp-mx6lfs19-etzsh9",
+        "name": "Pink 2",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#363636",
+        "bgColorLight": "#f0f0f0",
+        "colorDark": "#ababab",
+        "colorLight": "#898989",
+        "id": "cp-mx6lfs19-lij3b0",
+        "name": "Gray 2",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#3f1838",
+        "bgColorLight": "#f9d3f2",
+        "colorDark": "#dd08b6",
+        "colorLight": "#dd08b6",
+        "id": "cp-mx6lfs19-eiv4ej",
+        "name": "Pink 3",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#3f1818",
+        "bgColorLight": "#f9d3d3",
+        "colorDark": "#dd0808",
+        "colorLight": "#dd0808",
+        "id": "cp-mx6lfs19-yg8gp1",
+        "name": "Red 2",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#453617",
+        "bgColorLight": "#fff0d1",
+        "colorDark": "#ffae00",
+        "colorLight": "#b37a00",
+        "id": "cp-mx6lfs19-l1j4l2",
+        "name": "Amber",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#183f19",
+        "bgColorLight": "#d3f9d3",
+        "colorDark": "#08dd0c",
+        "colorLight": "#069b08",
+        "id": "cp-mx6lfs19-hyrl8p",
+        "name": "Green 2",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#171717",
+        "bgColorLight": "#d1d1d1",
+        "colorDark": "#666666",
+        "colorLight": "#000000",
+        "id": "cp-mx6lfs1a-bafd14",
+        "name": "Black",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#172d2e",
+        "bgColorLight": "#d1e8e8",
+        "colorDark": "#0d8486",
+        "colorLight": "#007d80",
+        "id": "cp-mx6lfs1a-zvhtkt",
+        "name": "Teal 2",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#2b3c1a",
+        "bgColorLight": "#e5f6d4",
+        "colorDark": "#70ce12",
+        "colorLight": "#549b0e",
+        "id": "cp-mx6lfs1a-t4dlio",
+        "name": "Lime 2",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#3f1831",
+        "bgColorLight": "#f9d3eb",
+        "colorDark": "#dd088f",
+        "colorLight": "#dd088f",
+        "id": "cp-mx6lfs1a-5lc448",
+        "name": "Pink 4",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#2c3521",
+        "bgColorLight": "#e6efdb",
+        "colorDark": "#73a636",
+        "colorLight": "#628d2e",
+        "id": "cp-mx6lfs1a-m47ij6",
+        "name": "Lime 3",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#253240",
+        "bgColorLight": "#dfecfa",
+        "colorDark": "#4e94e4",
+        "colorLight": "#4685cd",
+        "id": "cp-mx6lfs1a-1a7foj",
+        "name": "Blue 2",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#352e3c",
+        "bgColorLight": "#ecd3f9",
+        "colorDark": "#a880d0",
+        "colorLight": "#9308dd",
+        "id": "cp-mx6lfs1b-oaguvn",
+        "name": "Purple 3",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      },
+      {
+        "bgColorDark": "#36183f",
+        "bgColorLight": "#f1d3f9",
+        "colorDark": "#b314df",
+        "colorLight": "#af08dd",
+        "id": "cp-mx6lfs1b-s6ayx9",
+        "name": "Purple 4",
+        "textColorDark": "#e0e0e0",
+        "textColorLight": "#1a1a1a"
+      }
+    ],
+    "disabledFixedCommands": [],
+    "fallbackCalloutId": "note",
+    "globalStyle": {
+      "alignContentWithTitle": false,
+      "borderRadius": 4,
+      "borderSides": {
+        "bottom": false,
+        "left": false,
+        "right": false,
+        "top": false
+      },
+      "borderWidth": 2.5,
+      "contentScale": 1,
+      "heading": {
+        "borderRadius": 4,
+        "borderSides": {
+          "bottom": false,
+          "left": false,
+          "right": false,
+          "top": false
+        },
+        "borderWidth": 1.5,
+        "marginTop": 0.5,
+        "paddingBottom": 0.25,
+        "paddingTop": 0.25
+      },
+      "inline": {
+        "borderRadius": 16,
+        "borderSides": {
+          "bottom": false,
+          "left": false,
+          "right": false,
+          "top": false
+        },
+        "borderWidth": 1.5,
+        "fontScale": 1
+      },
+      "titleScale": 1
+    },
+    "headingCallouts": {
+      "enabled": true,
+      "refCleanTitles": true,
+      "refShowIcon": true,
+      "showFoldArrow": true
+    },
+    "iconLibraries": {
+      "hidden": [],
+      "order": []
+    },
+    "iconSources": {
+      "lastCategory": {
+        "material": ""
+      },
+      "lastEmojiSkinTone": 0,
+      "materialStyleDefault": "rounded",
+      "materialWeightDefault": 300
+    },
+    "inlineCallouts": {
+      "allowContent": true,
+      "enabled": true
+    },
+    "language": "auto",
+    "metadataColors": {
+      "enabled": true
+    },
+    "quickInsertSource": "all",
+    "suggestions": {
+      "callouts": true,
+      "metadata": true,
+      "metadataWords": [],
+      "themeCallouts": true,
+      "themeMetadata": true
+    },
+    "themeCalloutStyles": {
+      "enabled": true
+    },
+    "userImages": [],
+    "welcomeSeen": true
+  },
+  "version": 5,
+  "calloutStudioSync": {
+    "version": 2,
+    "stamps": {
+      "[\"callouts\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"note\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"note\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"note\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"note\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"note\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"note\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"note\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"note\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"note\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"note\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"note\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"note\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"note\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key-idea\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key-idea\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key-idea\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key-idea\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key-idea\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key-idea\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key-idea\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key-idea\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key-idea\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key-idea\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key-idea\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key-idea\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key-idea\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"space\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"space\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"space\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"space\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"space\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"space\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"space\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"space\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"space\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"space\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"space\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"space\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"space\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"instrumentation\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"instrumentation\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"instrumentation\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"instrumentation\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"instrumentation\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"instrumentation\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"instrumentation\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"instrumentation\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"instrumentation\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"instrumentation\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"instrumentation\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"instrumentation\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"instrumentation\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"image\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"image\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"image\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"image\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"image\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"image\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"image\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"image\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"image\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"image\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"image\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"image\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"image\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"cian\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"cian\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"cian\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"cian\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"cian\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"cian\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"cian\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"cian\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"cian\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"cian\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"cian\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"cian\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"cian\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"today\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"today\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"today\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"today\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"today\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"today\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"today\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"today\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"today\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"today\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"today\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"today\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"today\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"sun\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"sun\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"sun\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"sun\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"sun\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"sun\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"sun\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"sun\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"sun\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"sun\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"sun\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"sun\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"sun\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"atom\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"atom\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"atom\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"atom\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"atom\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"atom\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"atom\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"atom\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"atom\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"atom\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"atom\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"atom\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"atom\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"temperature\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"temperature\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"temperature\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"temperature\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"temperature\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"temperature\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"temperature\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"temperature\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"temperature\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"temperature\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"temperature\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"temperature\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"temperature\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"derivation\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"derivation\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"derivation\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"derivation\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"derivation\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"derivation\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"derivation\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"derivation\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"derivation\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"derivation\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"derivation\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"derivation\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"derivation\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"measure\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"measure\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"measure\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"measure\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"measure\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"measure\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"measure\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"measure\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"measure\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"measure\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"measure\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"measure\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"measure\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"math\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"math\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"math\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"math\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"math\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"math\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"math\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"math\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"math\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"math\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"math\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"math\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"math\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"spectra\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"spectra\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"spectra\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"spectra\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"spectra\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"spectra\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"spectra\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"spectra\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"spectra\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"spectra\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"spectra\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"spectra\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"spectra\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"catalog\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"catalog\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"catalog\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"catalog\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"catalog\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"catalog\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"catalog\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"catalog\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"catalog\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"catalog\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"catalog\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"catalog\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"catalog\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"bonus\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"bonus\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"bonus\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"bonus\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"bonus\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"bonus\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"bonus\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"bonus\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"bonus\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"bonus\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"bonus\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"bonus\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"bonus\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key points\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key points\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key points\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key points\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key points\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key points\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key points\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key points\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key points\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key points\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key points\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key points\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"key points\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"takeaway\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"takeaway\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"takeaway\",\"displayName\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"takeaway\",\"icon\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"takeaway\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"takeaway\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"takeaway\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"takeaway\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"takeaway\",\"paletteId\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"takeaway\",\"foldable\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"takeaway\",\"defaultFolded\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"takeaway\",\"builtIn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"takeaway\",\"source\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"welcomeSeen\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-zjidyw\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-zjidyw\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-zjidyw\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-zjidyw\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-zjidyw\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-zjidyw\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-zjidyw\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-zjidyw\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-zjidyw\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-7jcp26\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-7jcp26\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-7jcp26\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-7jcp26\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-7jcp26\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-7jcp26\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-7jcp26\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-7jcp26\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs18-7jcp26\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-etzsh9\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-etzsh9\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-etzsh9\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-etzsh9\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-etzsh9\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-etzsh9\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-etzsh9\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-etzsh9\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-etzsh9\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-lij3b0\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-lij3b0\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-lij3b0\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-lij3b0\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-lij3b0\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-lij3b0\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-lij3b0\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-lij3b0\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-lij3b0\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-eiv4ej\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-eiv4ej\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-eiv4ej\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-eiv4ej\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-eiv4ej\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-eiv4ej\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-eiv4ej\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-eiv4ej\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-eiv4ej\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-yg8gp1\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-yg8gp1\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-yg8gp1\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-yg8gp1\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-yg8gp1\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-yg8gp1\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-yg8gp1\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-yg8gp1\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-yg8gp1\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-l1j4l2\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-l1j4l2\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-l1j4l2\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-l1j4l2\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-l1j4l2\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-l1j4l2\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-l1j4l2\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-l1j4l2\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-l1j4l2\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-hyrl8p\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-hyrl8p\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-hyrl8p\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-hyrl8p\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-hyrl8p\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-hyrl8p\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-hyrl8p\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-hyrl8p\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs19-hyrl8p\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-bafd14\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-bafd14\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-bafd14\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-bafd14\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-bafd14\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-bafd14\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-bafd14\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-bafd14\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-bafd14\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-zvhtkt\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-zvhtkt\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-zvhtkt\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-zvhtkt\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-zvhtkt\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-zvhtkt\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-zvhtkt\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-zvhtkt\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-zvhtkt\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-t4dlio\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-t4dlio\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-t4dlio\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-t4dlio\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-t4dlio\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-t4dlio\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-t4dlio\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-t4dlio\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-t4dlio\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-5lc448\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-5lc448\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-5lc448\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-5lc448\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-5lc448\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-5lc448\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-5lc448\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-5lc448\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-5lc448\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-m47ij6\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-m47ij6\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-m47ij6\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-m47ij6\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-m47ij6\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-m47ij6\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-m47ij6\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-m47ij6\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-m47ij6\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-1a7foj\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-1a7foj\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-1a7foj\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-1a7foj\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-1a7foj\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-1a7foj\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-1a7foj\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-1a7foj\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1a-1a7foj\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-oaguvn\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-oaguvn\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-oaguvn\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-oaguvn\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-oaguvn\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-oaguvn\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-oaguvn\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-oaguvn\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-oaguvn\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-s6ayx9\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-s6ayx9\",\"id\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-s6ayx9\",\"name\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-s6ayx9\",\"colorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-s6ayx9\",\"colorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-s6ayx9\",\"bgColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-s6ayx9\",\"bgColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-s6ayx9\",\"textColorLight\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"customPalettes\",\"cp-mx6lfs1b-s6ayx9\",\"textColorDark\"]": [
+        1,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"settings\",\"competitorImportBannerHandled\"]": [
+        2,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"id\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"displayName\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"icon\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"colorLight\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"colorDark\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"bgColorLight\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"bgColorDark\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"textColorLight\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"textColorDark\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"foldable\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"defaultFolded\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"builtIn\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"source\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"paletteId\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ],
+      "[\"callouts\",\"answer\",\"customized\"]": [
+        3,
+        "2f782745-7139-4e39-9b00-ad38d116fd50"
+      ]
+    },
+    "fingerprint": "23ff0140d2d4a51f"
+  }
+}

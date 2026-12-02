@@ -123,12 +123,12 @@ $$
 Then, by using the definition of pressure with respect to force, we can find a relationship between velocity and pressure.
 
 $$
-\begin{align}
+\begin{aligned}
 	P = \frac{F}{A} \hspace{1cm} \Rightarrow \hspace{1cm} a = \frac{\mathrm{d} v}{\mathrm{d} t} = - \frac{\mathrm{d} P \, (\mathrm{d} x \, \mathrm{d} y)}{m} &= - \frac{\mathrm{d} P \, (\mathrm{d} y \, \mathrm{d} z)}{\rho \, (\mathrm{d} x \, \mathrm{d} y \, \mathrm{d} z)} = - \frac{\mathrm{d} P}{\rho \, \mathrm{d} x} \\
 	\mathrm{d} v &= - \frac{\mathrm{d} P}{\rho} \frac{\mathrm{d} t}{\mathrm{d} x} \\
 	\mathrm{d} v &= - \frac{\mathrm{d} P}{\rho} \frac{1}{v} \\
 	\mathrm{d} P &= - \rho \, v \; \mathrm{d} v
-\end{align}
+\end{aligned}
 $$
 
 Bringing these two relationships together, we have a relationship for the speed of sound in terms of pressure ($P$) and density ($\rho$).

@@ -39,10 +39,10 @@ The relativistic Doppler effect is different from the non-relativistic Doppler e
 > $$
 > \frac{\lambda_{\rm obs}}{\lambda_{\rm emt}} = \frac{f_{\rm emt}}{f_{\rm obs}} = 1 + \beta + \mathcal{O}(\beta^{2})
 > \hspace{1cm} \Rightarrow \hspace{1cm}
-> \begin{align}
+> \begin{aligned}
 > 	\Delta \lambda &= \lambda_{\rm obs} - \lambda_{\rm emt} = \beta \lambda_{\rm emt} \\
 > 	\Delta f &= f_{\rm obs} - f_{\rm emt} = - \beta f_{\rm emt} \\
-> \end{align}
+> \end{aligned}
 > $$
 > 
 > ...meaning if the observer and source are getting closer together ($v>0$) we have that the frequency increases, and that the frequency decreases for moving away.

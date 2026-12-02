@@ -21,11 +21,11 @@ aliases:
 The timescale needed for radiation and matter to reach a thermal equilibrium.
 
 $$t_{\gamma} \sim \frac{\ell}{c} \hspace{1cm} \text{where} \hspace{1cm} \ell = \frac{1}{\alpha} = \frac{1}{n \sigma} \hspace{2cm}
-\begin{align}
+\begin{aligned}
 	\ell &= \text{mean free path} \\
 	n &= \text{\# density of absorptions/scattering} \\
 	\sigma &= \text{cross-section}
-\end{align}$$
+\end{aligned}$$
 For the full ionization inside the [[Sun|sun]], the density of protons is $\rho \sim 1 \; {\rm g/cm^{3}}$, such that the mean-free-path (MFP) is $\ell \sim 1 \; {\rm cm}$.
 
 $$\textbf{For the Sun:} \quad \ell \approx \frac{m_{\rm p}}{\rho \, \sigma_{\rm T}} \sim 1 \; {\rm cm} \hspace{1cm} \Rightarrow \hspace{1cm} t_{\gamma} \approx 10^{-10} \; {\rm s}$$
@@ -47,14 +47,14 @@ $$t_{\rm dyn} \equiv  t_{\rm ff} = \sqrt{\frac{3 \pi}{32 G \rho}} \sim \frac{1}{
 > $$a = \frac{\mathrm{d}^{2} r}{\mathrm{d} t^{2}} = \frac{\mathrm{d} }{\mathrm{d} t} \left( \frac{\mathrm{d} r}{\mathrm{d} t} \right) = \frac{\mathrm{d} r}{\mathrm{d} t} \frac{\mathrm{d} }{\mathrm{d} r} \left( \frac{\mathrm{d} r}{\mathrm{d} t} \right) = v \, \frac{\mathrm{d} v}{\mathrm{d} r}$$
 > ...we can perform the separation of variables to find $t_{\rm ff}$.
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	v \, \frac{\mathrm{d} v}{\mathrm{d} r} = - \frac{G M}{r^{2}} \hspace{1cm} \Rightarrow \hspace{1cm} \int_{0}^{v} v' \, \mathrm{d} v' &= - \int_{R}^{r} \frac{G M}{r'^{2}}  \, \mathrm{d} r' \\
 > 	\frac{1}{2} \left( v^{2} - 0 \right) &= - G M \left( - \frac{1}{r} + \frac{1}{R} \right) \\
 > 	\frac{\mathrm{d} r}{\mathrm{d} t} = |v| &= \sqrt{\frac{2 G M}{R} \left( \frac{R}{r} - 1\right)}
-> \end{align}
+> \end{aligned}
 > $$
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	\int_{0}^{t_{\rm ff}} \; \mathrm{d} t &= \int_{R}^{0} \frac{\mathrm{d} r}{\sqrt{\frac{2 G M}{R} \left( \frac{R}{r} - 1\right)}} \\
 > 	\int_{0}^{t_{\rm ff}} \; \mathrm{d} t &= \int_{0}^{R} \frac{\mathrm{d} r}{\sqrt{\frac{2 G M}{R} \left( \frac{R}{r} - 1\right)}} \\
 > 	t_{\rm ff} &= \sqrt{\frac{R}{2 G M}} \; \int_{0}^{R} \left(\frac{R}{r} - 1\right)^{-1/2} \; \mathrm{d} r \\
@@ -63,7 +63,7 @@ $$t_{\rm dyn} \equiv  t_{\rm ff} = \sqrt{\frac{3 \pi}{32 G \rho}} \sim \frac{1}{
 > 	t_{\rm ff} &= \sqrt{\frac{R^{3}}{2 G M}} \; \int_{0}^{\pi/2} 2 \sin^{2} \theta \; \mathrm{d} \theta \\
 > 	t_{\rm ff} &= \sqrt{\frac{R^{3}}{2 G M}} \left(\frac{\pi}{2}\right) \\
 > 	t_{\rm ff} &= \sqrt{\frac{\pi ^{2} R^{3}}{8 G M}}
-> \end{align}
+> \end{aligned}
 > $$
 > *Note: We can flip the radial integration bounds from $[R_{0}, 0] \to [0, R_{0}]$ without worrying about flipping the sign. This is because the last separation of variables originates from the absolute value of the velocity, $|v|$, where the sign is yet undetermined.*
 > 
@@ -215,13 +215,13 @@ The expected number of expected collisions is...
 
 ![[strong-interactions.png|align:center|350]]
 
-$$\begin{align}
+$$\begin{aligned}
 	\text{\# of collisions} = n \cdot (v t) \cdot \sigma_{\rm strong} &= \left(\frac{3 N}{4 \pi R^{3}}\right) \cdot (v t) \cdot \left( \pi b_{\rm strong}^{2} \right) \\
 	\\
 	&= \frac{3 N}{4 \pi} \left(\frac{v^{2}}{G N m}\right)^{3} \cdot (v t) \cdot \pi \left(\frac{2 G m}{v^{2}}\right)^{2} \\
 	\\
 	&=\frac{3 v^{3} t}{G N^{2} m}
-\end{align}$$
+\end{aligned}$$
 
 ...such that the relaxation time for strong interactions is then defined as:
 
@@ -266,11 +266,11 @@ Instead of the star's trajectory changing dramatically due to a single interacti
 
 We assume the star will undergo small velocities kicks in a random walk, such that cumulative $\delta v$ is zero, but the square of the velocity changes is nonzero.
 
-$$\begin{align}
+$$\begin{aligned}
 	(\delta v )^{2} = \sum_{i}^{N} \left( \delta v_{i} \right)^{2} &= \int_{b_{\rm min}}^{b_{\rm max}} \underbrace{\left[ \, (2 \pi b \; \mathrm{d} b) \times (v t) \times n \, \right]}_{\text{\# of encounters within $\mathrm{d} b$}} \times \underbrace{\left[ \left(\frac{2 G m}{bv}\right)^{2} \right]}_{\delta v \text{ for each encounter}} \\
 	&= \left(\frac{8 \pi G^{2} m^{2} n \,t}{v}\right) \int_{b_{\rm min}}^{b_{\rm max}} \frac{\mathrm{d} b}{b} \\
 	&= \left(\frac{8 \pi G^{2} m^{2} n \,t}{v}\right) \ln \left(\frac{b_{\rm max}}{b_{\rm min}}\right)
-\end{align}$$
+\end{aligned}$$
 
 The bounds for this integration come from the size of the field ($b_{\rm max} \approx R$) and the impact parameter for a strong interaction ($b_{\rm min} \approx b_{\rm strong} = 2R/N$). 
 
@@ -283,12 +283,12 @@ $$v^{2} \sim (\delta v)^{2} \hspace{1cm} \Rightarrow \hspace{1cm} t_{\rm weak} \
 > 
 > If we take the velocity of the subject star to be comparable to the velocity dispersion of the field, then we can apply the [[Virial Theorem]] to the velocity.
 > 
-> $$\begin{align}
+> $$\begin{aligned}
 > 	\frac{t_{\rm weak}}{t_{\rm cross}} &\approx \left[ \left(\frac{v^{3}}{8 \pi G^{2} m^{2} n}\right) \frac{1}{\ln N} \right] \cdot \left[ \frac{v}{R} \right] \\
 > 	t_{\rm weak} &\approx \left[ \left(\frac{1}{8 \pi G^{2} m^{2}}\right) \left(\frac{v^{4}}{n R}\right) \frac{1}{\ln N} \right] \cdot t_{\rm cross} \\
 > 	t_{\rm weak} &\approx \left[ \left(\frac{1}{8 \pi G^{2} m^{2}}\right) \left(\frac{G N m}{R}\right)^{2} \left(\frac{4 \pi R^{3}}{3 N}\right) \left(\frac{1}{R}\right) \frac{1}{\ln N} \right] \cdot t_{\rm cross} \\
 > 	t_{\rm weak} &\approx \left[ \frac{N}{6 \ln N} \right] \cdot t_{\rm cross} \\
-> \end{align}$$
+> \end{aligned}$$
 > $$\boxed{\; t_{\rm weak} \approx \left(\frac{N}{6 \ln N}\right) \left(\frac{G N m}{v^{3}}\right) \approx \left(\frac{N}{6 \ln N}\right) \; t_{\rm cross} \;}$$
 
 > [!space]- For Different Astronomical Objects

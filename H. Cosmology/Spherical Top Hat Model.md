@@ -54,7 +54,7 @@ $$\begin{alignat}{3}
 
 If we take the derivative of $\alpha$ with respect to $\tau$, we can evaluate how the scale factor changes over the collapse. Going a step further with the separation of variables, we can find an expression for $\tau(\alpha)$.
 
-$$\begin{align}
+$$\begin{aligned}
     \frac{\mathrm{d} \alpha}{\mathrm{d} \tau} = \frac{\mathrm{d} }{\mathrm{d} \tau} \left(\frac{a}{a_{\rm ta}}\right) &= \frac{1}{H_{\rm ta}} \frac{\mathrm{d} }{\mathrm{d} t} \left(\frac{a}{a_{\rm ta}}\right) \\
         &= \frac{1}{H_{\rm ta}} \left(\frac{\dot{a}}{a_{\rm ta}}\right) 
             \hspace{1.2cm} {\color{gray} \left[ H(z) = H(a) = \frac{\dot{a}}{a} \right]} \\
@@ -64,17 +64,17 @@ $$\begin{align}
         &= \left(\frac{H_{0} a^{-3/2}}{H_{0} a_{\rm ta}^{-3/2}}\right) \alpha \\
         &= \left( \alpha^{-3/2} \right) \alpha \\
         &= \alpha^{-1/2}
-\end{align}$$
-$$\begin{align}
+\end{aligned}$$
+$$\begin{aligned}
     \frac{\mathrm{d} \alpha}{\mathrm{d} \tau} = \alpha^{-1/2} 
     \hspace{1cm} \Rightarrow \hspace{1cm}
     \int_{0}^{\alpha} (\alpha')^{1/2} \mathrm{d} \alpha' &= \int_{0}^{\tau} \mathrm{d} \tau' 
     \hspace{1cm} \Rightarrow \hspace{1cm}
     \boxed{\tau = \frac{2}{3} \alpha^{3/2}}
-\end{align}$$
+\end{aligned}$$
 
 From [[Newton's Laws of Motion|Newtonian mechanics]], we can derive the following acceleration of the collapse, and re-express it in terms of $\mathcal{R}$ with an overdensity parameter ($\xi$).
-$$\begin{align}
+$$\begin{aligned}
     \ddot{R} = \frac{\mathrm{d}^{2} R}{\mathrm{d} t^{2}} &= - \frac{G M}{R^{2}} \\
     \frac{\mathrm{d}^{2} R}{\mathrm{d} t^{2}} &= - \frac{G \left[ \rho_{\rm ta} \left( \frac{4}{3} \pi R_{\rm ta}^{3} \right) \right]}{R^{2}} \\
     \frac{1}{H_{\rm ta}^{2}} \left( \frac{\mathrm{d}^{2} R}{\mathrm{d} t^{2}} \right) &= \frac{1}{H_{\rm ta}^{2}} \left( - \frac{4 \pi R_{\rm ta}^{3} \rho_{\rm ta} G}{3 R^{2}} \right) \\
@@ -83,12 +83,12 @@ $$\begin{align}
     \frac{\mathrm{d}^{2} \mathcal{R}}{\mathrm{d} \tau^{2}} &= - \frac{4 \pi \rho_{\rm ta} G}{3 H_{\rm ta}^{2}} \left(\frac{1}{\mathcal{R}^{2}}\right) 
         \hspace{1cm} {\color{gray} \left[ \rho_{\rm ta} = \rho_{\rm crit}(z_{\rm ta}) \; \xi = \left(\frac{3 H_{\rm ta}^{2}}{8 \pi G}\right) \xi \right]} \\
     \frac{\mathrm{d}^{2} \mathcal{R}}{\mathrm{d} \tau^{2}} &= - \frac{\xi}{2} \left(\frac{1}{\mathcal{R}^{2}}\right) 
-\end{align}$$
+\end{aligned}$$
 $$\frac{\mathrm{d}^{2} \mathcal{R}}{\mathrm{d} \tau^{2}} = - \frac{\xi}{2 \mathcal{R}^{2}} \hspace{1cm} \text{where} \hspace{1cm} (\xi > 1 \text{ is an overdensity})$$
 
 With the boundary conditions at maximum radius $(a = a_{\rm ta})$ and the beginning of time $(a = \infty)$...
 
-$$\begin{align}
+$$\begin{aligned}
 	\left\{ \;
     \begin{alignedat}{3}
         \alpha &= 1 &\quad &\implies \frac{\mathrm{d} \mathcal{R}(\tau=\tfrac{2}{3})}{\mathrm{d} \tau} = 0 \\
@@ -98,7 +98,7 @@ $$\begin{align}
     \; \right\}
     \hspace{1cm} \Rightarrow \hspace{1cm}
     \boxed{\tau = \frac{1}{\sqrt{\xi}} \left( \frac{1}{2} \arcsin \left( 2 \mathcal{R} - 1 \right) - \sqrt{\mathcal{R} - \mathcal{R}^{2}} + \frac{\pi}{4} \right)}
-\end{align}$$
+\end{aligned}$$
 
 > [!math]- Linear Extrapolation for Density Contrast
 > 
@@ -130,12 +130,12 @@ $$\alpha_{\rm ta} = \frac{a_{\rm ta}}{a_{\rm ta}} = 1 \hspace{1.5cm} \mathcal{R}
 
 Applying these parameters to our $\tau$ expression above, we find the value of our overdensity parameter $(\xi)$ at turnaround ($R = R_{\rm ta}$) to be:
 
-$$\begin{align}
+$$\begin{aligned}
     \tau_{\rm ta} &= \frac{1}{\sqrt{\xi}} \left( \frac{1}{2} \arcsin \left( 2 \mathcal{R}_{\rm ta} - 1 \right) - \sqrt{\mathcal{R}_{\rm ta} - \mathcal{R}_{\rm ta}^{2}} + \frac{\pi}{4} \right) \\
     \frac{2}{3} &= \frac{1}{\sqrt{\xi}} \left( \frac{1}{2} \arcsin \left( 1 \right) + \frac{\pi}{4} \right) \\
     \frac{2}{3} &= \frac{1}{\sqrt{\xi}} \left(\frac{\pi}{2}\right) \\
     \xi &= \left(\frac{3 \pi}{4}\right)^{2}
-\end{align}$$
+\end{aligned}$$
 $$\boxed{\xi_{\rm ta} \equiv \frac{\rho_{\rm halo}}{\rho_{\rm universe}} = \frac{\rho_{\rm ta}}{\rho_{\rm crit}(z)} = \left(\frac{3 \pi}{4}\right)^{2}}$$
 
 $$\rho_{\rm ta} = \xi_{\rm ta} \; \rho_{\rm crit}(z_{\rm ta})  = \left(\frac{3 \pi}{4}\right)^{2} \left(\frac{3 H_{0}^{2} (1+z_{\rm ta})^{3}}{8 \pi G}\right) \hspace{1cm} \text{where} \hspace{1cm} H_{\rm ta} \equiv H_{0} (1+z_{\rm ta})$$
@@ -196,7 +196,7 @@ This $18 \pi^{2} \simeq 178$ is the defining overdensity of a "collapsed" object
 > 
 > Applying these energy values to the Virial Theorem:
 > 
-> $$\begin{align}
+> $$\begin{aligned}
 >     2 \left\langle K \right\rangle + \left\langle U \right\rangle = 0
 >     \hspace{1cm} \Rightarrow \hspace{1cm} 
 >     2 \left( \frac{3}{2} N k_{B} T \right) &+ \left( - \frac{3 G M^{2}}{5 R_{\rm vir}} \right) = 0 \\
@@ -204,7 +204,7 @@ This $18 \pi^{2} \simeq 178$ is the defining overdensity of a "collapsed" object
 >         {\color{gray} \left[ N = \frac{M}{m_{p}} \right]} \hspace{2cm} 
 >     T &= \frac{G M^{2}}{5 N k_{B} R_{\rm vir}} \\
 >     T &= \frac{G M m_{p}}{5 k_{B} R_{\rm vir}}
-> \end{align}$$
+> \end{aligned}$$
 > 
 > To write temperature ($T$) solely in terms of mass ($M$), we can re-express the virial radius ($R_{\rm vir}$) in terms of thermal equilibrium (virial) density.
 > 
@@ -217,11 +217,11 @@ This $18 \pi^{2} \simeq 178$ is the defining overdensity of a "collapsed" object
 >     \hspace{0.2cm} \right]$$
 >
 > 
-> $$\begin{align}
+> $$\begin{aligned}
 >     T &= \frac{G M m_{p}}{5 k_{B} R_{\rm vir}} \\
 >     T &= \frac{G M m_{p}}{5 k_{B}} \left(\frac{18 \pi^{2} H_{0}^{2}}{2 G M}\right)^{1/3} (1+z) \\
 >     T &= \left[ \frac{G m_{p} (1+z)}{5 k_{B}} \left(\frac{18 \pi^{2} H_{0}^{2}}{2 G}\right)^{1/3} \right] M^{2/3}
-> \end{align}$$
+> \end{aligned}$$
 ^1d19c7
 
 

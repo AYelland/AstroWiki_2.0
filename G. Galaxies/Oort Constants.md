@@ -73,16 +73,16 @@ This is effectively measuring the mean motion of the "local standard of rest" (L
 
 Using general trigonometric relations (i.e. law of sines), we can relate the associated quantities in the diagram above...
 
-$$\begin{align}
+$$\begin{aligned}
 	\sin \ell &= \frac{R \cos \alpha}{R_{0}} \\
 	\cos \ell &= \frac{d + R \sin \alpha}{R_{0}} \\
 	\tan \ell &= \frac{R \cos \alpha}{d + R \sin \alpha}
-\end{align} \hspace{2cm} 
+\end{aligned} \hspace{2cm} 
 \frac{R_{0}}{\cos \alpha} = \frac{R}{\sin \ell} = \frac{d}{\cos (\ell + \alpha)}$$
 
 Combining them together, we can find the relative radial and tangential velocity of the star with respect to the Sun (along the line-of-sight).
 
-$$\begin{align}
+$$\begin{aligned}
 	v_{\rm r, rel} &= \Theta \cos \alpha + \Theta_{0} \cos (90^{\circ} - \ell) \\
     &= \Theta \cos \alpha - \Theta_{0} \sin \ell \\
     &= \left( \omega R \right) \left( \frac{R_{0}}{R} \sin \ell \right) - \left( \omega_{0} R_{0} \right) \sin \ell \\
@@ -92,7 +92,7 @@ $$\begin{align}
        &= \Theta \sin \alpha - \Theta_{0} \cos \ell \\
        &= \left( \omega R \right) \left( \frac{R_{0} \cos \ell - d}{R} \right) - \left( \omega_{0} R_{0} \right) \cos \ell \\
        &= \left( \omega - \omega_{0} \right) R_{0} \cos \ell - \omega d
-\end{align}$$
+\end{aligned}$$
 
 If we then focus our scope to the solar neighborhood by assuming $d \ll R_{0}$, we can define radial region by:
 
@@ -102,27 +102,27 @@ This assumption allows us to take the Taylor expansion of the angular velocity. 
 
 $$\omega(R) \approx \omega(R_{0}) + \left. \frac{\mathrm{d} \omega}{\mathrm{d} R} \right|_{R_{0}} (R - R_{0}) + \underbrace{\left. \frac{\mathrm{d}^{2} \omega}{\mathrm{d} R^{2}} \right|_{R_{0}} (R - R_{0})^{2} + \dots}_{\text{drop higher order terms}}$$
 
-$$\begin{align}
+$$\begin{aligned}
     \omega - \omega_{0} = \omega(R) - \omega(R_{0}) &= \left. \frac{\mathrm{d} \omega}{\mathrm{d} R} \right|_{R_{0}} (R - R_{0}) \\
     &= \left[ \frac{1}{R} \frac{\mathrm{d} \Theta}{\mathrm{d} R} - \frac{\Theta}{R^{2}} \right]_{R_{0}} (R - R_{0}) \\
     &= \left[ \left( \frac{\mathrm{d} \Theta}{\mathrm{d} R} \right)_{R_{0}} - \frac{\Theta_{0}}{R_{0}} \right] \frac{(R - R_{0})}{R_{0}} \\
     &= \left[ \frac{\Theta_{0}}{R_{0}} - \left( \frac{\mathrm{d} \Theta}{\mathrm{d} R} \right)_{R_{0}} \right] \frac{d}{R_{0}} \cos \ell \\
-\end{align}$$
+\end{aligned}$$
 
 Plugging this back into our relative velocities ($v_{\rm r,rel}$, $v_{\rm \theta,rel}$), we can re-express these relationships in terms of $\Theta$ and its derivatives. These relationships define our **Oort Constants**.
-$$\begin{align}
+$$\begin{aligned}
     v_{\rm r, rel} &= \left( \omega - \omega_{0} \right) R_{0} \sin \ell \\
         &= \left[ \frac{\Theta_{0}}{R_{0}} - \left( \frac{\mathrm{d} \Theta}{\mathrm{d} R} \right)_{R_{0}} \right] d \sin \ell \cos \ell \\
         &= \underbrace{\frac{1}{2} \left[ \frac{\Theta_{0}}{R_{0}} - \left( \frac{\mathrm{d} \Theta}{\mathrm{d} R} \right)_{R_{0}} \right]}_{\rm \equiv \; A} \; d \sin 2 \ell
-\end{align}$$
-$$\begin{align}
+\end{aligned}$$
+$$\begin{aligned}
     v_{\rm \theta, rel} &= \left( \omega - \omega_{0} \right) R_{0} \cos \ell - \omega d \\
         &= \left[ \frac{\Theta_{0}}{R_{0}} - \left( \frac{\mathrm{d} \Theta}{\mathrm{d} R} \right)_{R_{0}} \right] d \cos^{2} \ell - \left( \frac{\Theta_{0}}{R_{0}} + \left[ \frac{\Theta_{0}}{R_{0}} - \left( \frac{\mathrm{d} \Theta}{\mathrm{d} R} \right)_{R_{0}} \right] \frac{d}{R_{0}} \cos \ell \right) d \\
         &= \frac{1}{2} \left[ \frac{\Theta_{0}}{R_{0}} - \left( \frac{\mathrm{d} \Theta}{\mathrm{d} R} \right)_{R_{0}} \right] d (\cos 2\ell + 1) - \left( \frac{\Theta_{0}}{R_{0}} + \left[ \frac{\Theta_{0}}{R_{0}} - \left( \frac{\mathrm{d} \Theta}{\mathrm{d} R} \right)_{R_{0}} \right] \frac{d}{R_{0}} \cos \ell \right) d \\
         &= \frac{1}{2} \left[ \frac{\Theta_{0}}{R_{0}} - \left( \frac{\mathrm{d} \Theta}{\mathrm{d} R} \right)_{R_{0}} \right] d \cos 2\ell + \frac{\Theta_{0}}{R_{0}} \left( \frac{d}{2} - d - \frac{d^{2}}{R_{0}} \cos \ell \right) + \left( \frac{\mathrm{d} \Theta}{\mathrm{d} R} \right)_{R_{0}} \left( - \frac{d}{2} + \frac{d^{2}}{R_{0}} \cos \ell \right) \\
         &= \frac{1}{2} \left[ \frac{\Theta_{0}}{R_{0}} - \left( \frac{\mathrm{d} \Theta}{\mathrm{d} R} \right)_{R_{0}} \right] d \cos 2\ell - \frac{d}{2} \frac{\Theta_{0}}{R_{0}} \underbrace{\left( 1 + \frac{2 d}{R_{0}} \cos \ell \right)}_{\approx 1} - \frac{d}{2} \left( \frac{\mathrm{d} \Theta}{\mathrm{d} R} \right)_{R_{0}} \underbrace{\left( 1 - \frac{2 d}{R_{0}} \cos \ell \right)}_{\approx 1} \\
         &= \underbrace{\left( \frac{1}{2} \left[ \frac{\Theta_{0}}{R_{0}} - \left( \frac{\mathrm{d} \Theta}{\mathrm{d} R} \right)_{R_{0}} \right] \right)}_{\equiv \; A} \,d \cos 2\ell + \underbrace{\left( - \frac{1}{2} \left[ \frac{\Theta_{0}}{R_{0}} + \left( \frac{\mathrm{d} \Theta}{\mathrm{d} R} \right)_{R_{0}} \right] \right)}_{\equiv \, B} d
-\end{align}$$
+\end{aligned}$$
 
 In summary, the relative radial and tangential velocities can be expressed in terms of the Oort Constants ($A$ and $B$).
 

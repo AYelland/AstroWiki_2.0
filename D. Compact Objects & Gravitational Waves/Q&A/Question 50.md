@@ -40,32 +40,32 @@ $$
 > [!derivation]- Mass Conservation Derivation
 > 
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	\frac{\partial \rho}{\partial t} + \frac{1}{r^{2}} \frac{\partial }{\partial r} (r^{2} \rho v) = 0 \hspace{1cm} \Rightarrow \hspace{1cm} \frac{\mathrm{d} }{\mathrm{d} x} (\rho v) &= 0 \\
 > 	\int \mathrm{d} (\rho v) &= 0 \\
 > 	\rho v - \rho_{0} v_{\rm S} &= 0
-> \end{align}
+> \end{aligned}
 > $$
 > $$\rho v = \underbrace{\rho_{0} v_{\rm S}}_{\text{constant}}$$
 
 > [!derivation]- Momentum Conservation Derivation
 > 
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	\frac{\partial v}{\partial t} + v \frac{\partial v}{\partial r} + \frac{1}{\rho} \frac{\partial P}{\partial r} = \frac{1}{\rho} f_{\rm r} \hspace{1cm} \Rightarrow \hspace{1cm} \rho v \frac{\mathrm{d} v}{\mathrm{d} x} + \frac{\mathrm{d} P}{\mathrm{d} x} &= 0 \\
 > 	\left( 2 \rho v \frac{\mathrm{d} v}{\mathrm{d} x} - \rho v \frac{\mathrm{d} v}{\mathrm{d} x} \right) + \frac{\mathrm{d} P}{\mathrm{d} x} &= 0 \\
 > 	\text{(mass continuity)} \hspace{1cm} \Rightarrow \hspace{1cm} \left( 2 \rho v \frac{\mathrm{d} v}{\mathrm{d} x} - \frac{\mathrm{d} \rho}{\mathrm{d} x} v^{2} \right) + \frac{\mathrm{d} P}{\mathrm{d} x} &= 0 \\
 > 	\frac{\mathrm{d} }{\mathrm{d} x} \left( \rho v^{2}  \right) + \frac{\mathrm{d} P}{\mathrm{d} x} &= 0 \\
 > 	\frac{\mathrm{d} }{\mathrm{d} x} \left( \rho v^{2} + P \right) &= 0 \\
 > 	\int \mathrm{d} \left( \rho v^{2} + P \right) &= 0
-> \end{align}
+> \end{aligned}
 > $$
 > $$P + \rho v^{2} = \underbrace{\cancelto{0}{P_{0}} + \rho_{0} v_{\rm S}^{2}}_{\text{constant}}$$
 
 > [!derivation]- Energy Conservation Derivation
 > 
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	\frac{\partial \epsilon}{\partial t} + \frac{1}{r^{2}} \frac{\partial }{\partial r} \left[ r^{2} (\epsilon + P) v \right] = 0 \hspace{1cm} \Rightarrow \hspace{1cm} \frac{\mathrm{d} }{\mathrm{d} x} \left[(\epsilon + P) v \right] &= 0 \\
 > 	\\
 > 	\frac{\mathrm{d} }{\mathrm{d} x} \left[ \left( \frac{1}{2} \rho v^{2} + \frac{3}{2} n k_{\rm B} T + P \right) v \right] &= 0 \\
@@ -73,7 +73,7 @@ $$
 > 	\rho v \; \frac{\mathrm{d} }{\mathrm{d} x} \left[ \frac{1}{2} v^{2} + \frac{5}{2} \frac{P}{\rho} \right] &= 0 \\
 > 	\rho v \; \frac{\mathrm{d} }{\mathrm{d} x} \left[ \frac{1}{2} v^{2} + \frac{5}{2} \frac{P}{\rho} \right] &= 0 \\
 > 	\int \mathrm{d} \left( \frac{1}{2} v^{2} + \frac{5}{2} \frac{P}{\rho} \right) &= 0
-> \end{align}
+> \end{aligned}
 > $$
 > $$\frac{1}{2} v^{2} + \frac{5}{2} \frac{P}{\rho} = \underbrace{\frac{1}{2} v_{\rm S}^{2} + \cancelto{0}{\frac{5}{2} \frac{P_{0}}{\rho_{0}}}}_{\text{constant}}$$
 

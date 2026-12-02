@@ -25,13 +25,13 @@ The **gravitational binding energy** is the minimum potential energy necessary t
 For a spherical body with a constant, uniform density, we can apply the *spherical shell method* to calculate this potential energy value.
 
 $$
-\begin{align}
+\begin{aligned}
 	U_{\rm G} &= - \int_{0}^{M} \frac{G M(r) \; \mathrm{d} m}{r} \\
 	&= - \int_{0}^{R} \frac{G \left( \frac{4}{3} \pi r^{3} \rho \right) \left( 4 \pi r^{2} \rho \; \mathrm{d} r \right)}{r}  \\
 	&= - \frac{16 G \pi^{2} \rho^{2}}{3} \int_{0}^{R} r^{4} \; \mathrm{d} r \\
 	&= - \frac{16 G \pi^{2} R^{5} \rho^{2}}{15} \textcolor{gray}{\hspace{1cm} \text{where} \hspace{1cm} M = \rho V = \rho \left( \frac{4}{3} \pi R^{3} \right)} \\
 	&= - \frac{3 G M^{2}}{5 R}
-\end{align}
+\end{aligned}
 $$
 
 ## Nuclear Binding Energy

@@ -43,20 +43,20 @@ where we use parameters from the molecular cloud the [[sun]] was presumably form
 
 **3) Equating the Pressures**
 $$
-\begin{align}
+\begin{aligned}
 	P_{\rm ram} &= P_{\rm ISM} \\
 	\rho_{\rm sw} \, v_{n}^{2} &= n_{\rm ISM} \, k_{\rm B} \, T_{\rm ISM} \\
 	\left( \left(\frac{R_{\rm AU}}{r}\right)^{2} \rho_{\rm sw, AU} \right) \, (v_{\rm \odot, esc})^{2} &= n_{\rm ISM} \, k_{\rm B} \, T_{\rm ISM} \\
 	&\Downarrow
-\end{align}
+\end{aligned}
 $$
 $$
-\begin{align}
+\begin{aligned}
 	r &= \left( \sqrt{\frac{\rho_{\rm sw, AU} \, (v_{\rm \odot, esc})^{2}}{n_{\rm ISM} \, k_{\rm B} \, T_{\rm ISM}}} \right) \; {\rm AU} \\
 	&\approx \left( \sqrt{(\frac{(10^{-21} \; {\rm kg/m^{3}}) \, (6 \times 10^{5} \; {\rm m/s})^{2}}{(10^{4} \; {\rm m^{3}}) \, (10^{-23} \; \pu{kg m^{2} s^{-2} K^{-1}}) \, (10^{5} \; {\rm K})}} \right) \; {\rm AU} \\
 	&\approx 10^{\frac{1}{2}(-21+11-4+23-5)} \; {\rm AU} \\
 	&\sim 100 \, {\rm AU}
-\end{align}
+\end{aligned}
 $$
 
 ##### Does the local interstellar medium begin at this boundary? Explain.

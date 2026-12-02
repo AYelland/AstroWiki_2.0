@@ -19,10 +19,10 @@ Generally, we consider the iron content of the universe to linearly increasing i
 The absolute abundance represents the number of atoms (per unit of volume) of a specific element in a given star, relative to the abundance hydrogen. The hydrogen abundance value below is set to $12$ by definition.
 
 $$\log_{10} \left({\frac {N_{\mathrm {A}}}{N_{\mathrm {H}}}}\right) = \log_{10} \varepsilon ({\rm A}) - \underbrace{\log_{10} \varepsilon ({\rm H})}_{= \ 12} \hspace{1cm} \text{where} \hspace{1cm}
-\begin{align}
+\begin{aligned}
 	&N_{\rm A} = \ce{A} \text{ atoms per unit of volume} \\
 	&N_{\rm H} = \ce{H} \text{ atoms per unit of volume}
-\end{align}$$
+\end{aligned}$$
 
 **Abundance Ratio, $\left[ \ce{A/B} \right]$** ^31901d
 
@@ -39,12 +39,12 @@ $$\left[\ce{A}/\ce{B}\right] = {\log_{10} \varepsilon ({\rm A})}_{*} - {\log_{10
 
 > [!example] For the magnesium-iron ratio ($[\ce{Mg/Fe}]$) ...
 > $$
-> \begin{align}
+> \begin{aligned}
 > \left[\ce{Mg}/\ce{Fe}\right] = \left[\ce{Mg}/\ce{H}\right] - \left[\ce{Fe}/\ce{H}\right] &= \left[ \log_{10} \varepsilon(\ce{Mg})_* - \log_{10} \varepsilon(\ce{Mg})_\odot \right] - \left[ \log_{10} \varepsilon(\ce{Fe})_* - \log_{10} \varepsilon(\ce{Fe})_\odot \right] \\
 > &\\
 > &= \left[ \log_{10} \left( \frac{N_\ce{Mg}}{N_\ce{H}} \right)_* - \log_{10} \left( \frac{N_\ce{Mg}}{N_\ce{H}} \right)_\odot \right] - \left[ \log_{10} \left( \frac{N_\ce{Fe}}{N_\ce{H}} \right)_* - \log_{10} \left( \frac{N_\ce{Fe}}{N_\ce{H}} \right)_\odot \right] \\
 > &= \log_{10} \left( \frac{N_\ce{Mg}}{N_\ce{Fe}} \right)_* - \log_{10} \left( \frac{N_\ce{Mg}}{N_\ce{Fe}} \right)_\odot
-> \end{align}
+> \end{aligned}
 > $$
 > 
 > The solar metallicity of $\log_{10} \varepsilon (\ce{Fe}) = 7.46 \pm 0.04$ (*see https://arxiv.org/pdf/2105.01661*).

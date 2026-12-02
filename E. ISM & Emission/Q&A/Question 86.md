@@ -12,12 +12,12 @@ Consider the scattering of a non-relativistic charge ($q$) with mass ($m$) accel
 
 The [[Larmor Formula]] tells us the power/radiation emitted will vary with the acceleration of the charge. However, we will assume the speed is $v$ uniform in the region of interest where most power is emitted (near closest approach). Using Coulomb's force for the acceleration...
 
-$$\begin{align}
+$$\begin{aligned}
 	a(r) = \frac{F(r)}{m} &= \frac{1}{m} \left( \frac{1}{4 \pi \epsilon_{0}} \frac{q \,Q}{r^{2}} \right) \\
 	&= \frac{q \, Q}{4 \pi \epsilon_{0} m} \left(\frac{1}{(vt)^{2} + b^{2}}\right) \\
 	&= \frac{q \, Q}{4 \pi \epsilon_{0} m \, b^{2}} \left[ 1 + \left(\frac{vt}{b}\right)^{2}\right]^{-1} \\
 	&= \frac{q \, Q}{4 \pi \epsilon_{0} m \, b^{2}} \left[ 1 + \left(\frac{t}{\tau}\right)^{2}\right]^{-1} \hspace{1cm} \text{where} \hspace{1cm} \tau = \frac{b}{v}
-\end{align}$$
+\end{aligned}$$
 
 ...where ($r$) is the distance between the particles and ($\tau = b/v$) is the timescale which the accelerating charge emits radiation *on the approach*. To account for electron deceleration radiation as it leaves the interaction region, we can multiply the timescale by two ($\tau = b/v \; \longrightarrow \; \tau' = 2 \tau = 2 b /\nu$) such that $t'$ represents the "time within the interaction region". 
 

@@ -27,13 +27,13 @@ $$
 The magnetic moment is  $|m| \propto B R^{3}$ , such that $|\ddot{m}| \propto B R^{3} \Omega$ . Therefore, bringing them together...
 
 $$
-\begin{align}
+\begin{aligned}
 	\dot{E}_{\rm B} \; &\propto \; \dot{E}_{\rm rot} \\
 	|\ddot{m}|^{2} \; &\propto \; I \Omega \dot{\Omega} \\
 	\left( B R^{3} \Omega \right)^{2} \; &\propto \; I \Omega \dot{\Omega} \\
 	\left( \frac{B R^{3}}{P} \right)^{2} \; &\propto \; \left( M R^{2} \right) \left( P^{-1} \right) \left( \dot{P} P^{-2} \right) \\
 	B^{2} \; &\propto \; \dot{P} P
-\end{align}
+\end{aligned}
 $$
 $$\boxed{\; B \propto ( \dot{P} P )^{1/2} \;}$$
 

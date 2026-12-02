@@ -12,6 +12,8 @@ Maybe a more helpful diagram is the [[Mass Cut Diagram]] that directly correlate
 
 ![[Mass Cut Diagram#The Modified Mass Cut Diagram]]
 
+![[Mass Cut Diagram#A Different Mass Cut Diagram...]]
+
 > [!space] Star Formation
 > All stars exhibit a common beginning, wherein a molecular cloud collapses if is larger than the [[Jeans Formalism#Jeans Mass|Jeans Mass]] (or smaller than the [[Jeans Formalism#Jeans Length|Jeans Length]]). The mass of the initial molecular cloud and following protostar determine the rate of how fast it progresses through the [[Hertzsprung-Russell Diagram#Pre-Main Sequence|Pre-Main Sequence]] and where it begins on the [[Hertzsprung-Russell Diagram#Main Sequence (MS)|Main Sequence Line]].
 
@@ -21,21 +23,22 @@ Maybe a more helpful diagram is the [[Mass Cut Diagram]] that directly correlate
 
 A summary of the stellar phases is shown below, where evolution takes place from top to bottom.
 
-| <nobr>Evolutionary Stage</nobr>                                                 | <nobr>Time in Stage</nobr>          |
-| ------------------------------------------------------------------------------- | ----------------------------------- |
-| Collapse                                                                        |                                     |
-| [[Hertzsprung-Russell Diagram#Hayashi Track|Hayashi Track]]                                   |                                     |
-| [[Hertzsprung-Russell Diagram#Henyey Track|Henyey Track]]                                    |                                     |
-| [[Hertzsprung-Russell Diagram#Main Sequence (MS)|Main Sequence (MS)]]                              | $t \sim 10^{10} \; {\rm yr}$        |
-| [[Hertzsprung-Russell Diagram#Subgiant Branch (SGB)|Subgiant Branch (SGB)]]                           |                                     |
-| [[Hertzsprung-Russell Diagram#Red Giant Branch (RGB)|Red Giant Branch (RGB)]]                          | $t \sim 10^{10} \; {\rm yr}$        |
-| [[Hertzsprung-Russell Diagram#Helium Flash|Helium Flash]]                                    | $t \sim \mathcal{O}({\rm seconds})$ |
-| [[Hertzsprung-Russell Diagram#Horizontal Branch|Horizontal Branch]]                               | $t \sim 10^{8} \; {\rm yr}$         |
-| [[Hertzsprung-Russell Diagram#Asymptotic Giant Branch (AGB)|Asymptotic Giant Branch (AGB)]]                   | $t \sim 10^{6} \; {\rm yr}$         |
-| [[Hertzsprung-Russell Diagram#^thermal-pulses-helium\|Thermal Pulses (TP-AGB)]] | ^^^                                 |
-| [[Hertzsprung-Russell Diagram#Post-Asymptotic Giant Branch (Post-AGB)|Post-Asymptotic Giant Branch (Post-AGB)]]         | ^^^                                 |
-| Planetary Nebula                                                                | $t \sim 10^{5} \; {\rm yr}$         |
-| [[Stellar Classes#White Dwarf|White Dwarf]]                                            | *Indefinite?*                       |
+| <nobr>Evolutionary Stage</nobr>                                                 | <nobr>Time in Stage</nobr>                |                                     |
+| ------------------------------------------------------------------------------- | ----------------------------------------- | ----------------------------------- |
+| Collapse                                                                        |                                           |                                     |
+| [[Hertzsprung-Russell Diagram#Hayashi Track\| Hayashi Track]]                           |                                     |
+| [[Hertzsprung-Russell Diagram#Henyey Track\| Henyey Track]]                            |                                     |
+| [[Hertzsprung-Russell Diagram#Main Sequence (MS)\| Main Sequence (MS)]]                      | $t \sim 10^{10} \; {\rm yr}$        |
+| [[Hertzsprung-Russell Diagram#Subgiant Branch (SGB)\| Subgiant Branch (SGB)]]                   |                                     |
+| [[Hertzsprung-Russell Diagram#Red Giant Branch (RGB)\| Red Giant Branch (RGB)]]                  | $t \sim 10^{10} \; {\rm yr}$        |
+| [[Hertzsprung-Russell Diagram#Helium Flash\| Helium Flash]]                            | $t \sim \mathcal{O}({\rm seconds})$ |
+| [[Hertzsprung-Russell Diagram#Horizontal Branch\| Horizontal Branch]]                       | $t \sim 10^{8} \; {\rm yr}$         |
+| [[Hertzsprung-Russell Diagram#Asymptotic Giant Branch (AGB)\| Asymptotic Giant Branch (AGB)]]           | $t \sim 10^{6} \; {\rm yr}$         |
+| [[Hertzsprung-Russell Diagram#^thermal-pulses-helium\|Thermal Pulses (TP-AGB)]] | ^^^                                       |                                     |
+| [[Hertzsprung-Russell Diagram#Post-Asymptotic Giant Branch (Post-AGB)\| Post-Asymptotic Giant Branch (Post-AGB)]] | ^^^                                 |
+| Planetary Nebula                                                                | $t \sim 10^{5} \; {\rm yr}$               |                                     |
+| [[Stellar Classes#White Dwarf\| White Dwarf]]                             | *Indefinite?*                       |
+
  
 ![[Mnemonics#^hr-diagram-lowM]]
 
@@ -46,9 +49,9 @@ A summary of the stellar phases is shown below, where evolution takes place from
 | <nobr>Evolutionary Stage</nobr>                    | <nobr>Time in Stage</nobr>  |
 | -------------------------------------------------- | --------------------------- |
 | Collapse                                           |                             |
-| [[Hertzsprung-Russell Diagram#Hayashi Track|Hayashi Track]]      |                             |
-| [[Hertzsprung-Russell Diagram#Henyey Track|Henyey Track]]       |                             |
-| [[Hertzsprung-Russell Diagram#Main Sequence (MS)|Main Sequence (MS)]] | $t \sim 10^{7} \; {\rm yr}$ |
+| [[Hertzsprung-Russell Diagram#Hayashi Track\|Hayashi Track]]      |                             |
+| [[Hertzsprung-Russell Diagram#Henyey Track\|Henyey Track]]       |                             |
+| [[Hertzsprung-Russell Diagram#Main Sequence (MS)\|Main Sequence (MS)]] | $t \sim 10^{7} \; {\rm yr}$ |
 | Blue Supergiant                                    |                             |
 | Red Supergiant                                     | $t \sim 10^{6} \; {\rm yr}$ |
 | Supernova                                          |                             |

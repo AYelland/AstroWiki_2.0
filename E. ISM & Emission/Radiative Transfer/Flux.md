@@ -48,11 +48,11 @@ Our frequency space is usually restricted from our observational equipment; ther
 > $$
 > F = \iint_{S} \mathbf{\vec{V}} \cdot \mathbf{\vec{n}} \; \mathrm{d} S = \iint_{S} |\mathbf{\vec{V}}| \cos \theta \; \mathrm{d} S 
 > \hspace{1cm} \text{where} \hspace{1cm} 
-> \begin{align}
+> \begin{aligned}
 > F &= \text{flux} \\
 > \mathbf{\vec{V}} &= \text{quantity vector field} \\
 > \mathbf{\vec{n}} &= \text{normal vector to $\mathrm{d} S$}
-> \end{align}
+> \end{aligned}
 > $$
 > In the definition of radiant flux...
 > $$F = \int_{\Omega} \frac{\mathrm{d} E_{\nu}}{\mathrm{d} A \, \mathrm{d} t \, \mathrm{d} \nu}$$
@@ -63,10 +63,10 @@ Our frequency space is usually restricted from our observational equipment; ther
 > Through the conservation of energy (through [[Luminosity]]) between surfaces of two concentric spheres with radii ($r_{1}$, $r_{2}$), we find that flux follows the inverse-square law.
 >
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	L_{1}  = F_{1} \left( 4 \pi r_{1}^{2} \right) &= F_{2} \left( 4 \pi r_{2}^{2} \right) = L_{2} \\
 > 	\frac{F_{1}}{F_{2}} &= \left(\frac{r_{2}}{r_{1}} \right)^{2} \hspace{1cm} \Rightarrow \hspace{1cm} F \propto \frac{1}{r^{2}}
-> \end{align}
+> \end{aligned}
 > $$
 > 
 > ![[Inverse_square_law.svg.png|align:center|400]]

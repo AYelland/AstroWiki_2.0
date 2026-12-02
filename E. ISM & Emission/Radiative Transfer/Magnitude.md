@@ -73,10 +73,10 @@ $$\int (F_{\nu})_{\rm AB} T_X(\nu) \mathrm{d}\nu = (F_{\nu})_{\rm AB} \int T_X(\
  This means, using this calibration allows us to immediately extract a constant in the apparent magnitude expression.
  
 $$
-\begin{align}
+\begin{aligned}
 	m_{\nu} &= -2.5 \log_{10} \left(\frac{F_{\nu}}{(F_{\nu})_{\rm AB}}\right) \\
 	&= -2.5 \log_{10} (F_{\nu}) - 48.6
-\end{align}
+\end{aligned}
 $$
 $$
 \begin{alignat}{2}
@@ -97,11 +97,11 @@ $$m_{\rm X, AB} - m_{\rm X, Vega} = -2.5\log_{10}\left(\frac{\int (F_{\nu})_{\rm
 
 For example, this gives us...
 $$
-\begin{align}
+\begin{aligned}
     U_{\rm AB} &= U_{\rm Vega} - 0.8 \\
     B_{\rm AB} &= B_{\rm Vega} - 0.11 \\
     V_{\rm AB} &= V_{\rm Vega} \\
-\end{align}
+\end{aligned}
 $$
 
 ## Absolute Magnitude
@@ -112,12 +112,12 @@ $$\underbrace{M - m}_{\text{dist. modulus}} = -2.5 \log_{10} \left(\frac{F_{10 {
 
 With [[Flux#^fdb0f0|flux scaling with the inverse-square law]], we can express the [[#apparent magnitude]] measured at a distance $D$ and vise versa.
 $$
-\begin{align}
+\begin{aligned}
 	M - m &= -2.5 \log_{10} \left(\frac{F_{10 {\rm pc}}}{F_{\rm D}}\right) \\
 	&= -2.5 \log_{10} \left( \frac{L}{4 \pi (10 \; {\rm pc})^{2}} \cdot \frac{4 \pi D^{2}}{L} \right) \\
 	&= -2.5 \log_{10} \left(\frac{D}{10 \; {\rm pc}}\right)^{2} \\
 	&= -5 \left(\log_{10}D - 1 \right) \hspace{1.5cm} \hspace{1cm} \Rightarrow \hspace{1cm} D = 10^{\frac{m - M + 5}{5}}
-\end{align}
+\end{aligned}
 $$
 
 ## Bolometric Magnitude
@@ -129,14 +129,14 @@ $$(M_{\rm bol,1} - M_{\rm bol,2}) = - 2.5 \log _{10} \left( \frac{L_{1}}{L_{2}} 
 > [!derivation]-
 > Begin with the equations for [[#Absolute Magnitude]] for two different sources.
 > $$
-> \begin{align}
+> \begin{aligned}
 	> (M_{\rm bol,1} - m_{1}) - (M_{\rm bol,2} - m_{2}) &= -2.5\log _{10} \left( \frac{F_{10,1}}{F_{D,1}} \right) + 2.5\log _{10} \left( \frac{F_{10,2}}{F_{D,2}} \right) \\
 	> (M_{\rm bol,1} - M_{\rm bol,2}) + (m_{2} - m_{1}) &= - 2.5 \log _{10} \left( \frac{F_{D,2} \cdot F_{10,1}}{F_{10,2} \cdot F_{D,1}} \right) \\
 	> (M_{\rm bol,1} - M_{\rm bol,2}) - \cancelto{0}{(m_{1} - m_{2})} &= - 2.5 \log _{10} \left( \frac{F_{10,1}}{F_{10,2}} \right) + \cancelto{0}{2.5 \log _{10} \left( \frac{F_{D,1} }{F_{D,2}} \right)} \\
 	> &\Downarrow \\
 	> (M_{\rm bol,1} - M_{\rm bol,2}) &= - 2.5 \log _{10} \left( \frac{F_{10,1}}{F_{10,2}} \right) \hspace{1cm} \textcolor{gray}{L = F \; (4 \pi D_{\rm L}^{2})}\\
 	> (M_{\rm bol,1} - M_{\rm bol,2}) &= - 2.5 \log _{10} \left( \frac{L_{1}}{L_{2}} \right)
-> \end{align}
+> \end{aligned}
 > $$
 
 For a star labelled $\star$ , then we can relate the bolometric magnitude of the star relative to bolometric magnitude of the [[Sun]]

@@ -90,7 +90,7 @@ Very filamentary and chaotic-looking structure, which arises from a combination 
 
 | <nobr>ISM %</nobr>Mass | ISM % Volume | <nobr>Scale Height</nobr> <br> ${\rm [pc]}$ | Temperature <br> ${\rm [K]}$ | Density <br>${\rm \left[ \frac{particles}{cm^{3}} \right]}$ | State of Hydrogen | Observational Traces                                                                  |
 | ---------------------- | :----------: | :-----------------------------------------: | :--------------------------: | :---------------------------------------------------------: | :---------------: | ------------------------------------------------------------------------------------- |
-| $\sim 30 \%$           |  $20-50 \%$  |                   $1000$                    |            $8000$            |                          $0.2-0.5$                          |      ionized      | [[Spectral Features#H-alpha|H-alpha]] emission and [[Neutron Star#Pulsar\|pulsar]] dispersion |
+| $\sim 30 \%$           |  $20-50 \%$  |                   $1000$                    |            $8000$            |                          $0.2-0.5$                          |      ionized      | [[Spectral Features#H-alpha\|H-alpha]] emission and [[Neutron Star#Pulsar\|pulsar]] dispersion |
 
 Primarily surrounding [[Spectral Classes#O|O]] & [[Spectral Classes#B|B]] stars and hot [[Stellar Classes#White Dwarf|WDs]].
 
@@ -110,11 +110,11 @@ Primarily surrounding [[Spectral Classes#O|O]] & [[Spectral Classes#B|B]] stars 
 
 | <nobr>ISM %</nobr>Mass | ISM % Volume | <nobr>Scale Height</nobr> <br> ${\rm [pc]}$ | Temperature <br> ${\rm [K]}$ | Density <br>${\rm \left[ \frac{particles}{cm^{3}} \right]}$ | State of Hydrogen | Observational Traces                                                                     |
 | ---------------------- | :----------: | :-----------------------------------------: | :--------------------------: | :---------------------------------------------------------: | :---------------: | ---------------------------------------------------------------------------------------- |
-|                        |   $< 1 \%$   |                    $70$                     |            $8000$            |                       $10^{2}-10^{4}$                       |      ionized      | [[Spectral Features#H-alpha|H-alpha]] emission, pulsar dispersion, and radio recombination lines |
+|                        |   $< 1 \%$   |                    $70$                     |            $8000$            |                       $10^{2}-10^{4}$                       |      ionized      | [[Spectral Features#H-alpha\|H-alpha]] emission, pulsar dispersion, and radio recombination lines |
 
 **HII Regions** are...
 - Dense, hot regions of [[#Ionized Hydrogen|singly ionized hydrogen]] found around hot, young stars ([[Spectral Classes#O|O]] & [[Spectral Classes#B|B]] stars)
-- The gas is ionized by the star's strong stellar winds (observed by the [[Spectral Features#H-alpha|H-alpha]] line)
+- The gas is ionized by the star's strong stellar winds (observed by the [[Spectral Features#H-alpha\|H-alpha]] line)
 
 In galaxies, HII regions are found in:
 - the arms of [[Galaxy Classification#Spiral Galaxy|spiral galaxies]]

@@ -36,7 +36,7 @@ $$R < \lambda_{J}
 
 Combining the two stability criteria with the epicyclic frequency ($\kappa = \sqrt{2} \, \Omega$), we can derive the critical velocity dispersion for Toomre's Full Stability Criterion.
 
-$$\begin{align}
+$$\begin{aligned}
 \lambda_{J} \ge R_{\rm rot} 
 \hspace{1cm} \Rightarrow \hspace{1cm} 
 \begin{aligned}[t]
@@ -46,7 +46,7 @@ $$\begin{align}
 \sigma &\ge \frac{4 G \Sigma}{\sqrt{3} \, \Omega} \\
 \sigma &\ge \sqrt{32}{3} \, \left(\frac{G \Sigma}{\kappa}\right) \approx 3.26 \, \left(\frac{G \Sigma}{\kappa}\right)
 \end{aligned}
-\end{align}$$
+\end{aligned}$$
 
 $$\sigma_{\rm crit} \equiv \sqrt{32}{3} \, \left(\frac{G \Sigma}{\kappa}\right) \approx 3.26 \, \left(\frac{G \Sigma}{\kappa}\right) 
 \hspace{1cm} \Rightarrow \hspace{1cm}

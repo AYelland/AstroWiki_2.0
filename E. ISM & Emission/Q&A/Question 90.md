@@ -10,7 +10,7 @@ Name five molecules found in the interstellar medium and comment on how they are
 
 | Molecule      | Name                                                    | <nobr>Detection Mechanisms</nobr> | Notes                                                        |
 | ------------- | ------------------------------------------------------- | --------------------------------- | ------------------------------------------------------------ |
-| $\ce{H_{2}}$  | <nobr>[[Interstellar Medium#Molecular Hydrogen|Molecular Hydrogen]]</nobr> | Vibrational Transitions           | Most abundant molecule.                                      |
+| $\ce{H_{2}}$  | <nobr>[[Interstellar Medium#Molecular Hydrogen\|Molecular Hydrogen]]</nobr> | Vibrational Transitions           | Most abundant molecule.                                      |
 | $\ce{CO}$     | Carbon Monoxide                                         | Rotational Transitions            | Second most abundant molecule, by a factor of $\sim 10^{4}$. |
 | $\ce{CH_{4}}$ | Methane                                                 | Vibrational Transitions           |                                                              |
 | $\ce{NH_{3}}$ | Ammonia                                                 | Vibrational Transitions           |                                                              |

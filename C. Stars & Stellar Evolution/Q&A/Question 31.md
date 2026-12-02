@@ -49,14 +49,14 @@ The configuration is **unstable** when
 > $$P_{\rm gas} \propto \rho^{\gamma} \propto \left(\frac{M}{R^{3}}\right)^{\gamma} \hspace{2cm} P_{\rm HSE} \propto \frac{M \rho}{R} \propto \frac{M^{2}}{R^{4}}$$
 > $$\mathrm{d} P_{\rm gas} \propto - R^{(-3\gamma-1)} \; \mathrm{d} R \hspace{2cm} \mathrm{d} P_{\rm HSE} \propto - R^{-5} \; \mathrm{d} R$$
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	\mathrm{d} P_{\rm gas} &> \mathrm{d} P_{\rm HSE} \\
 > 	- R^{(-3\gamma-1)} \; \mathrm{d} R &> - R^{-5} \; \mathrm{d} R \\
 > 	R^{-3\gamma} &< R^{-4} \\
 > 	R^{\gamma} &> R^{4/3} \\
 > 	\gamma \ln R &> \frac{4}{3} \ln R \\
 > 	\gamma &> \frac{4}{3}
-> \end{align}
+> \end{aligned}
 > $$
 > This is the criteria for the gas pressure to be able to bounce back to equilibrium. Additionally, this is the criteria for the total mass to have a inverse proportionality relationship to radius ($M_{\rm tot} \propto R^{-n}$), which is the desired state. (think of density for justification)
 

@@ -66,26 +66,26 @@ $$
 > 
 > Using [[Center of Mass & Relative Coordinates]] with Lagrangian Mechanics...
 > $$
-\begin{align}
+\begin{aligned}
 > 	T &= \frac{1}{2} \mu \left( \dot{r}^{2} + r^{2} \dot{\phi}^{2} \right) \\
 > 	U &= - \frac{G M \mu}{r} = - \frac{k}{r} \\
 > 	\\
 > 	\mathcal{L} &= T - U = \frac{1}{2} \mu \left( \dot{r}^{2} + r^{2} \dot{\phi}^{2} \right) + \frac{k}{r}
-> \end{align}
+> \end{aligned}
 > $$
 > ...we can find the equations of motion for $r$ and $\phi$ through the Euler-Lagrange equation.
 > 
 > **Equation of Motion for $\phi(t)$ :** 
 > 
 > $$
-\begin{align}
+\begin{aligned}
 > 	\frac{\mathrm{d} }{\mathrm{d} t} \left( \frac{\partial \mathcal{L}}{\partial \dot{\phi}} \right) - \frac{\partial \mathcal{L}}{\partial \phi} &= 0 \\
 > 	\frac{\mathrm{d} }{\mathrm{d} t} \left( \mu r^{2} \dot{\phi} \right) &= 0
 > 	\hspace{1cm} \Rightarrow \hspace{1cm}
 > 	\frac{\mathrm{d} L}{\mathrm{d} t} = 0
 > 	\hspace{1cm} \text{where} \hspace{1cm}
 > 	L \equiv \mu r^{2} \dot{\phi}
-> \end{align}
+> \end{aligned}
 > $$
 > This is a statement of the **Conservation of Angular Momentum ($L$)**. Re-writing our Lagrangian in terms of $L$...
 > $$
@@ -95,28 +95,28 @@ $$
 > **Equation of Motion for $r(t)$ :**
 > 
 > $$
-\begin{align}
+\begin{aligned}
 > 	\frac{\mathrm{d} }{\mathrm{d} t} \left( \frac{\partial \mathcal{L}}{\partial \dot{r}} \right) - \frac{\partial \mathcal{L}}{\partial r} &= 0 \\
 > 	\frac{\mathrm{d} }{\mathrm{d} t} \left( \mu \dot{r} \right) - \left( \mu r \dot{\phi}^{2} - \frac{k}{r^{2}} \right) &= 0 \\
 > 	\frac{\mathrm{d} }{\mathrm{d} t} \left( \mu \dot{r} \right) - \mu r \dot{\phi}^{2} + \frac{k}{r^{2}} &= 0 \\
 > 	\mu \ddot{r} - \frac{L^{2}}{\mu r^{3}} + \frac{k}{r^{2}} &= 0
-> \end{align}
+> \end{aligned}
 > $$
 > $$
 > \left[ \hspace{1cm}
-\begin{align}
+\begin{aligned}
 > 	\dot{r} = \frac{\mathrm{d} r}{\mathrm{d} t} &= \frac{\mathrm{d} \phi}{\mathrm{d} t} \frac{\mathrm{d} r}{\mathrm{d} \phi} \hspace{1cm} \textcolor{gray}{\left\{ \dot{\phi} = \frac{\mathrm{d} \phi}{\mathrm{d} t} = \frac{L}{\mu r^{2}} \right\}} \\
 > 	&= \frac{L}{\mu r^{2}} \frac{\mathrm{d} r}{\mathrm{d} \phi} \\
 > 	\\
 > 	\ddot{r} = \frac{\mathrm{d}^{2} r}{\mathrm{d} t^{2}} &= \frac{\mathrm{d} }{\mathrm{d} t} \left( \frac{\mathrm{d} r}{\mathrm{d} t} \right) \\
 > 	&= \frac{\mathrm{d} \phi}{\mathrm{d} t} \frac{\mathrm{d} }{\mathrm{d} \phi} \left( \frac{\mathrm{d} \phi}{\mathrm{d} t} \frac{\mathrm{d} r}{\mathrm{d} \phi}  \right) \\
 > 	&= \frac{L^{2}}{\mu^{2} r^{2}} \frac{\mathrm{d} }{\mathrm{d} \phi} \left( \frac{1}{r^{2}} \frac{\mathrm{d} r}{\mathrm{d} \phi} \right)
-> \end{align}
+> \end{aligned}
 > \hspace{1cm} \right]
 > $$
 > 
 > $$
-\begin{align}
+\begin{aligned}
 > 	\mu \ddot{r} - \frac{L^{2}}{\mu r^{3}} + \frac{k}{r^{2}} &= 0 \\
 > 	\mu \left[ \frac{L^{2}}{\mu^{2} r^{2}} \frac{\mathrm{d} }{\mathrm{d} \phi} \left( \frac{1}{r^{2}} \frac{\mathrm{d} r}{\mathrm{d} \phi} \right) \right] - \frac{L^{2}}{\mu r^{3}} + \frac{k}{r^{2}} &= 0 \\
 > 	\frac{\mathrm{d} }{\mathrm{d} \phi} \left( \frac{1}{r^{2}} \frac{\mathrm{d} r}{\mathrm{d} \phi} \right) - \frac{1}{r} + \frac{\mu k}{L^{2}} &= 0 \\
@@ -126,7 +126,7 @@ $$
 > 			C = \frac{\mu k}{L^{2}} \\
 > 	\frac{\mathrm{d}^{2} W}{\mathrm{d} \phi^{2}} + W - C &= 0 \\
 > 	\frac{\mathrm{d}^{2} Y}{\mathrm{d} \phi^{2}} + Y &= 0 \hspace{1cm} \text{where} \hspace{1cm} Y(r) = W(r) - C \\
-> \end{align}
+> \end{aligned}
 > $$
 > This  is the differential equation for the simple harmonic oscillator equation. After simplifying the solution form...
 > $$
@@ -157,11 +157,11 @@ $$
 > [!note] 
 > With the [[#Conservation of Energy]], we can express the *eccentricity ($\varepsilon$)* in terms of total energy ($E$).
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	a (1 - \varepsilon^{2}) = \frac{L^{2}}{\mu k} \hspace{1cm} \Rightarrow \hspace{1cm} E &= - \frac{\mu k}{2 a} = - \frac{\mu^{2} k^{2} (1 - \varepsilon^{2})}{2 L^{2}} \\
 > 	& \\
 > 	&\boxed{\varepsilon = \sqrt{1 + \frac{2 E L^{2}}{\mu^{2} k^{2}}}}
-> \end{align}
+> \end{aligned}
 > $$
 
 ## Kepler's 2nd Law
@@ -174,11 +174,11 @@ $$\frac{\mathrm{d} A}{\mathrm{d} t} = \frac{L}{2 \mu} \hspace{1cm} \text{where} 
 > [!derivation] Proof of Statement (2)
 > We look at a small period of time ($\mathrm{d} t$) and take the time derivative of the area of a the created triangle...
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	\mathrm{d} A &= \frac{1}{2} r \, (r \, \mathrm{d} \phi) + \cancelto{\rm \; 0, \; second \ order}{\frac{1}{2} (r \, \mathrm{d} \phi) \, \mathrm{d} r} \\
 > 	\\
 > 	\frac{\mathrm{d} A}{\mathrm{d} t} &= \frac{\mathrm{d} }{\mathrm{d} t} \left( \frac{1}{2} r^{2} \, \mathrm{d} \phi \right) = \frac{1}{2} r^{2} \dot{\phi} = \frac{L}{2 \mu} \; \boxed{= \text{constant}}
-> 	\end{align}
+> 	\end{aligned}
 > $$
 
 ## Kepler's 3rd Law
@@ -193,7 +193,7 @@ $$
 We compare the area of an ellipse ($A = \pi a b$) to the rate of change in the area ($\frac{\mathrm{d} A}{\mathrm{d} t}$). 
 >
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	\pi a b &= \int_{0}^{P} \left( \frac{\mathrm{d} A}{\mathrm{d} t} \right) \; \mathrm{d} t
 	> 	\hspace{1.4cm}
 	> 	\textcolor{gray}{\left[ b = a \sqrt{1 - \varepsilon^{2}} \right]} \\
@@ -205,7 +205,7 @@ We compare the area of an ellipse ($A = \pi a b$) to the rate of change in the a
 	> \pi a^{2}\sqrt{1 - \varepsilon^{2}} &= \frac{P}{2} \sqrt{G M a (1 - \varepsilon^{2})} \\
 > 	\\
 > 	P^{2} &= \frac{4 \pi^{2} a^{3}}{G M} \hspace{1cm} \Rightarrow \hspace{1cm} \boxed{ \;P^{2} \propto a^{3} \;}
-> \end{align}
+> \end{aligned}
 > $$
 
 
@@ -226,9 +226,9 @@ In a bound Keplerian Orbit, energy is conserved.
 > $$
 > $$
 > \left[ \hspace{1cm}
-> \begin{align}
+> \begin{aligned}
 > 	\text{Equation of Motion for $r(t)$:} \hspace{1cm} \ddot{r} = \frac{L^{2}}{\mu^{2} r^{3}} - \frac{k}{\mu r^{2}}
-> \end{align}
+> \end{aligned}
 > \hspace{1cm} \right]
 > $$
 > $$
@@ -240,7 +240,7 @@ In a bound Keplerian Orbit, energy is conserved.
 
 With energy conserved throughout the orbit, we can write the energy in terms of of the semi-major axis ($a$) by choosing to specifically look at one position of the orbit. By convention, we take the initial position of $m_{2}$ to be at the pericenter.
 $$
-\begin{align}
+\begin{aligned}
 	\phi_{0} \equiv \phi(t_{0} = 0) = 0 &\hspace{1cm} \Rightarrow \hspace{1cm} r(\phi_{0}) = \frac{a (1 - \varepsilon^{2})}{1 + \varepsilon}  = a (1 - \varepsilon) \\
 	\\
 	E &= \frac{1}{2} \mu \dot{r}^{2} + \frac{L^{2}}{2 \mu r^{2}} - \frac{k}{r} 
@@ -253,7 +253,7 @@ $$
 	&= \frac{k}{2a} \left( \frac{(1 - \varepsilon^{2})}{(1 - \varepsilon)^{2}} - \frac{2}{(1 - \varepsilon)} \right)\\
 	&= - \frac{k}{2a} \\
 	&= - \frac{G M \mu}{2a} \\
-\end{align}
+\end{aligned}
 $$
 $$
 \boxed{ \; E = - \frac{G M \mu}{2 a} = - \frac{G M_{1} M_{2}}{2 a} \; }

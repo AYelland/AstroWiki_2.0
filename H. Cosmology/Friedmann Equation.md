@@ -76,15 +76,15 @@ $$E^{2}(a) = \underbrace{\left(\frac{\rho_{M,0}}{\rho_{c,0}}\right)}_{\Omega_{M,
 + \underbrace{\left(\frac{\rho_{k,0}}{\rho_{c,0}}\right)}_{\Omega_{k,0}} (1+z)^{2} 
 + \underbrace{\left(\frac{\rho_{\Lambda,0}}{\rho_{c,0}}\right)}_{\Omega_{\Lambda,0}}$$
 
-$$\boxed{\; \begin{align}
+$$\boxed{\; \begin{aligned}
 	H^{2}(a) &= H_{0}^{2} E^{2}(a) \\
 	E^{2}(a) &= \Omega_{M,0} \, a^{-3} + \Omega_{r,0} \, a^{-4} + \Omega_{k,0} \, a^{-2} + \Omega_{\Lambda,0}
-\end{align}}$$
+\end{aligned}}$$
 $${\rm or}$$
-$$\boxed{\; \begin{align}
+$$\boxed{\; \begin{aligned}
 	H^{2}(z) &= H_{0}^{2} E^{2}(z) \\
 	E^{2}(z) &= \Omega_{M,0} \, (1+z)^{3} + \Omega_{r,0} \, (1+z)^{4} + \Omega_{k,0} \, (1+z)^{2} + \Omega_{\Lambda,0}
-\end{align}}$$
+\end{aligned}}$$
 
 > [!note] 
 > 

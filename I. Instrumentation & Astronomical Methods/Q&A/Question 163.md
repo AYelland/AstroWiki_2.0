@@ -10,8 +10,8 @@ Major [[Instruments#LIGO|LIGO]] Discoveries:
 
 | Event    | Source                                                 | Notes                                                                                                                                                                                           |
 | -------- | ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| GW150914 | [[Binary Stars\|Binary]] [[Black Hole]] Merger (BBH)   | [[Gravitational Waves#Chirp Mass|Chirp Mass]] ($M_{\rm c}$) $\sim 30 \, M_{\odot}$ which resulted in Nobel prize                                                                                           |
-| GW170817 | [[Binary Stars\|Binary]] [[Neutron Star]] Merger (BNS) | First (and only) detection with EM follow-up by [[Instruments#Fermi|Fermi]] that led to [[Gamma Ray Burst\|GRB]] detection.                                                                           |
+| GW150914 | [[Binary Stars\|Binary]] [[Black Hole]] Merger (BBH)   | [[Gravitational Waves#Chirp Mass\|Chirp Mass]] ($M_{\rm c}$) $\sim 30 \, M_{\odot}$ which resulted in Nobel prize                                                                                           |
+| GW170817 | [[Binary Stars\|Binary]] [[Neutron Star]] Merger (BNS) | First (and only) detection with EM follow-up by [[Instruments#Fermi\|Fermi]] that led to [[Gamma Ray Burst\|GRB]] detection.                                                                           |
 | GW190521 | [[Binary Stars\|Binary]] [[Black Hole]] Merger (BBH)   | One of the progenitors ($\sim 85\,M_{\odot}$) and the [[Black Hole#Intermediate-Mass Black Hole\|IMBH]] remnant ($\sim 150\,M_\odot$) lay in the [[Black Hole#^mass-gap\|Pair Instability Gap]] |
 ![[LIGO_ObservingTimeline.png|align:center|550]]
 

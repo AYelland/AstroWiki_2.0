@@ -30,7 +30,7 @@ $$
 If we solve the RTE, then we can define the **source function** ($S_{\nu}$).
 
 $$
-\begin{align}
+\begin{aligned}
 	\frac{\mathrm{d} I_{\nu}}{\mathrm{d} z} &= j_{\nu} - \alpha_{\nu} I_{\nu} \\
 	\frac{1}{\alpha_{\nu}} \frac{\mathrm{d} I_{\nu}}{\mathrm{d} z} &= \frac{j_{\nu}}{\alpha_{\nu}} - I_{\nu} \\
 	\frac{\mathrm{d} I_{\nu}}{\mathrm{d} \tau_{\nu}} &= S_{\nu} - I_{\nu} \hspace{1cm} \text{where} \hspace{1cm} \boxed{S_{\nu} \equiv \frac{j_{\nu}}{\alpha_{\nu}}} \\
@@ -38,7 +38,7 @@ $$
 	\frac{\mathrm{d} }{\mathrm{d} \tau_{\nu}} \underbrace{\left( I_{\nu} e^{\tau_{\nu}} \right)}_{x} &= \underbrace{S_{\nu} e^{\tau_{\nu}}}_{y} \\
 	x(\tau_{\nu}) - x(0) &= \int_{0}^{\tau_{\nu}} y(\tau_{\nu}') \; \mathrm{d} \tau_{\nu}' \\
 		x(\tau_{\nu}) - x(0) &= \int_{0}^{\tau_{\nu}} y(\tau_{\nu}') \; \mathrm{d} \tau_{\nu}' \\
-\end{align}
+\end{aligned}
 $$
 
 With this definition, we can use the value of $\tau_{\nu}(z)$ to determine the visibility through the space in between a source and the observer.

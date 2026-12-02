@@ -89,7 +89,7 @@ $$
 Using the circular orbit approximation and mass conservation laws, we can evaluate the angular momentum conservation at the boundary ($r = R_{\rm M}$)...
 
 $$
-\begin{align}
+\begin{aligned}
 	\tau_{\rm pulsar} + \tau_{\rm disk} &= 0 \\
 	I \dot{\Omega} + \dot{m} \Omega r^{2} &= 0
 		\hspace{1cm} \textcolor{gray}{\left[ \; \dot{m} = - \dot{M} \; \right]} \\
@@ -102,7 +102,7 @@ $$
 	\dot{\Omega} &\propto \frac{\dot{M}}{R^{2}} \sqrt{\frac{G R_{\rm M}}{M}} \textcolor{gray}{\quad \propto - \frac{\dot{P}}{P^{2}}} \\
 	\\
 	\dot{P} &\propto \left( - \frac{P^{2}}{R^{2}} \sqrt{\frac{G}{M}} \right) \; \dot{M} R_{\rm M}^{1/2}
-\end{align}
+\end{aligned}
 $$
 
 Comparing to the the [[Question 54|accretion power]] we can identify the relationship between the spin-up rate and the luminosity.

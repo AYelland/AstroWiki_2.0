@@ -15,11 +15,11 @@ $$
 By assuming the stellar surface emits as a [[Blackbody Radiation|blackbody]], we can measure the flux output of a star in the [[Photometry#UBVRI Filters|B and V bands]] , take their difference, and find the color index (B-V) used on the [[Hertzsprung-Russell Diagram]]. 
 
 $$
-\begin{align}
+\begin{aligned}
 	\lambda_{\rm short} - \lambda_{\rm long} \quad \equiv \quad m_{\rm short \lambda} &- m_{\rm long \lambda} = -2.5\log_{10} \left(\frac{F_{\rm short \lambda}}{F_{\rm long \lambda}}\right) \\
 	&\Downarrow \\
 	B-V \quad \equiv \quad m_{\rm B} &- m_{\rm V} = -2.5\log_{10} \left(\frac{F_{\rm B}}{F_{\rm V}}\right)
-\end{align}
+\end{aligned}
 $$
 
 ![[wiens_stars.jpeg|align:center|500]]

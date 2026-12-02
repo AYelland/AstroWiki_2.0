@@ -42,7 +42,7 @@ $$\sigma_{M}^{2} = \sigma_{R}^{2} = \frac{1}{2 \pi^{2}} \int_{0}^{\infty} \mathr
 
 To then set up the expression for the mass function $N(M)$. We begin by taking the difference of the probabilities for the given mass range: $[ M, \; M + \mathrm{d} M]$. This represents a total number distribution for the masses in this volume.
 
-$$\begin{align}
+$$\begin{aligned}
     N(M) \mathrm{d} M &= \left[ P_{>\delta_{c}}(M) - P_{>\delta_{c}}(M + \mathrm{d} M) \right] \\
         &= \frac{\mathrm{d} P_{>\delta_{c}}}{\mathrm{d} M} \; \mathrm{d} M \\
         &= \frac{\mathrm{d} P_{>\delta_{c}}}{\mathrm{d} \sigma_{M}} \;\frac{\mathrm{d} \sigma_{M}}{\mathrm{d} M} \; \mathrm{d} M \\
@@ -58,7 +58,7 @@ $$\begin{align}
         & \nonumber \\
         &= \left( \left(\frac{\delta_{c}}{\sqrt{2 \pi} \sigma_{M}^{2}}\right) \exp \left[ - \frac{\delta_{c}^{2}}{2 \sigma_{M}^{2}} \right] \right) \; \frac{\mathrm{d} \sigma_{M}}{\mathrm{d} M} \; \mathrm{d} M  \\
         &= \frac{1}{\sqrt{2 \pi}} \; \left(\frac{\delta_{c}}{\sigma_{M}^{2}}\right) \exp \left[ - \frac{\delta_{c}^{2}}{2 \sigma_{M}^{2}} \right] \; \frac{\mathrm{d} \sigma_{M}}{\mathrm{d} M} \; \mathrm{d} M
-\end{align}$$
+\end{aligned}$$
 
 By dividing the number distribution the mean volume $[ M / \rho_{0} ]$, this converts it to a comoving number density for halos of mass $M$.
 
@@ -74,7 +74,7 @@ $$n(M) \mathrm{d} M = \frac{1}{\sqrt{2 \pi}} \; \left(\frac{\rho_{0} \delta_{c}}
 
 To normalize the mass function, we can integrate the volume fraction on the range $M \in [0, \; 1]$. *(Here, I have re-absorbed the growth factor $D$ back into the variance.)*
 
-$$\begin{align}
+$$\begin{aligned}
     \mathcal{N} &= \int_{0}^{1} N(M) \; \mathrm{d} M \\
         &= \int_{0}^{1} \frac{1}{\sqrt{2 \pi}} \; \left(\frac{\delta_{c}}{\sigma_{R}}\right) \exp \left[ - \frac{\delta_{c}^{2}}{2 \sigma_{R}} \right] \; \frac{\mathrm{d} \ln (\sigma_{R})}{\mathrm{d} M} \; \mathrm{d} M \\
         &= \int_{0}^{1} \frac{1}{\sqrt{2 \pi}} \; \left(\frac{\delta_{c}}{\sigma_{R}^{2}}\right) \exp \left[ - \frac{\delta_{c}^{2}}{2 \sigma_{R}^{2}} \right] \; \frac{\mathrm{d} \sigma_{R}}{\mathrm{d} M} \; \mathrm{d} M \\
@@ -89,7 +89,7 @@ $$\begin{align}
         &= \frac{1}{\sqrt{\pi}} \int_{0}^{\infty} \exp \left[ - x^{2} \right] \; \mathrm{d} x \\
         &= \frac{1}{\sqrt{\pi}} \left[ \frac{\sqrt{\pi}}{2} \right] \\
         &= \frac{1}{2}
-\end{align}$$
+\end{aligned}$$
 
 $$\boxed{\mathcal{N} = \int_{0}^{1} n(M) \; \mathrm{d} M = \frac{1}{2} \ne 1}$$
 

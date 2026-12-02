@@ -33,10 +33,10 @@ $$
 A **Jansky** (${\rm Jy}$) is a unit of [[Flux#Specific Flux|specific flux]], **not** a measurement of [[Intensity#Specific Intensity|specific intensity]] (or *brightness temperature*). 
 
 $$
-\begin{align}
+\begin{aligned}
 	1 \; {\rm Jy} &= 10^{-23} \; {\rm erg} \cdot {\rm s^{-1}} \cdot {\rm cm^{-2}} \cdot {\rm Hz^{-1}} \\
 	1 \; {\rm Jy} &= 10^{-26} \; {\rm W} \cdot {\rm m^{-2}} \cdot {\rm Hz^{-1}}
-\end{align}
+\end{aligned}
 $$
 
 If you measure a [[Flux#Specific Flux|specific flux]] $(F_{\nu})$ expressed in Janskys with a detector that has a field of view of $\Omega$ steradians, then we can convert to a *brightness temperature* by...

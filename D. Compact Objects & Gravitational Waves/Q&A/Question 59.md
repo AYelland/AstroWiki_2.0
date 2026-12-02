@@ -41,13 +41,13 @@ The binary masses in the system will remain gravitationally bound if $E < 0$. Ot
 Plugging in the expression for $v_{0}^{2}$ into our limit such that...
 
  $$
-\begin{align}
+\begin{aligned}
 	E < 0 \hspace{1cm} \Rightarrow \hspace{1cm} \hspace{3cm} \frac{1}{2} \mu v_{0}^{2} &- \frac{G (q M_{1}) M_{2}}{a} < 0 \\
 	\\\
 	\frac{1}{2} \mu v_{0}^{2} &< \frac{G q M_{1} M_{2}}{a} \\
 	\frac{1}{2} \left(\frac{(q M_{1}) M_{2}}{M}\right) \left(\frac{G M_{0}}{a}\right) &< \frac{G q M_{1} M_{2}}{a} \\
 	\frac{1}{2} &< \left(\frac{M}{M_{0}}\right)
-\end{align}
+\end{aligned}
 $$
 
 ...the masses will remain in a bound orbit after the SN if....

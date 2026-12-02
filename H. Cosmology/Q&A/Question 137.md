@@ -54,10 +54,10 @@ $$E^{2}(a) = \frac{H^{2}(a)}{H_{0}^{2}} = \Omega_{M} \, a^{-3} + \Omega_{k} \, a
 
 ...such that when we use the separation of variables to find the time dependence, we find...
 
-$$\begin{align}
+$$\begin{aligned}
 	H(a) = \frac{\dot{a}}{a}&= H_{0} \sqrt{\Omega_{M} \, a^{-3} + (1-\Omega_{M}) \, a^{-2}} \\
 	\frac{\dot{a}}{a} &= \frac{H_{0} \,\Omega_{M}^{1/2}}{a} \sqrt{a^{-1} + \left(\frac{1-\Omega_{M}}{\Omega_{M}}\right)}
-\end{align}$$
+\end{aligned}$$
 $$\Downarrow$$
 $$\int_{0}^{a(t)} \left( a^{-1} + \left(\tfrac{1-\Omega_{M}}{\Omega_{M}}\right) \right)^{-1/2} \; \mathrm{d} a = \int_{0}^{t} H_{0} \, \Omega_{M}^{1/2} \; \mathrm{d} t$$
 

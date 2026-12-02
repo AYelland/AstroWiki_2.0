@@ -84,10 +84,10 @@ $$\mathcal{L}(T) =  n^{2} \, \Lambda(T) - n \, \Gamma(T)$$
 
 However, we are interested in the *stability* of these thermal equilibrium points. This is dependent on the derivative (turning points) of the loss function.
 
-$$\begin{align}
+$$\begin{aligned}
 	&\left. \frac{\partial \mathcal{L}}{\partial T} \right|_{T'} > 0 \hspace{1cm} \Rightarrow \hspace{1cm} \text{stable equilibrium} \\ 
 	&\left. \frac{\partial \mathcal{L}}{\partial T} \right|_{T'} <0 \hspace{1cm} \Rightarrow \hspace{1cm} \text{unstable equilibrium}
-\end{align}$$
+\end{aligned}$$
 
 ![[ISM_stability.png|align:center|600]]
 

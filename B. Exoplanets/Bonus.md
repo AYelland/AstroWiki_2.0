@@ -10,13 +10,13 @@ aliases:
 We can directly determine the density of the star if we assume the planet's orbit is circular and much smaller than the star (${\rm M_{\rm p} \ll M_{*}}$). If we measure the duration ($T$) and period ($P$) of a transit, then by [[Kepler's Laws of Planetary Motion#Kepler's 3rd Law|Kepler's 3rd Law]]...
 
 $$
-\begin{align}
+\begin{aligned}
 	P^{2} = \frac{4 \pi^{2} a^{3}}{G M_{\rm tot}} &\approx \frac{4 \pi^{2} a^{3}}{G M_{*}} \hspace{2cm} \textcolor{gray}{\left[ M_{\rm tot} = (M_{\rm p} + M_{*}) \approx M_{*} \right]}\\
 	&= \frac{4 \pi^{2}}{G} \frac{\left[ a^{3} / \left( \frac{4}{3} \pi R_{*}^{3} \right) \right]}{\left[ M_{*} / \left( \frac{4}{3} \pi R_{*}^{3} \right) \right]} \\
 	&= \frac{4 \pi^{2}}{G} \left(\frac{3}{4 \pi}\right) \left(\frac{a^{3}}{R_{*}^{3}}\right) \left(\frac{1}{\rho_{*}}\right) \\
 
 	&= \frac{3 \pi}{G} \left(\frac{a}{R_{*}}\right)^{3} \left(\frac{1}{\rho_{*}}\right)
-\end{align}
+\end{aligned}
 $$
 
 Furthermore, $T/P$ is the ratio of the arc length for the time the planet is passing in front of the star to that of the whole orbit (for circular orbits).

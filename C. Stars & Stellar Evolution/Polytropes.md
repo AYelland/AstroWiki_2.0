@@ -69,7 +69,7 @@ $$
 > [!derivation]-
 > Beginning this the hydrostatic equilibrium equation, we take the derivative with respect to $r$ to introduce the mass continuity relationship. This will create a relationship representative of a Poisson Equation ($\nabla^{2} \Phi = 4 \pi G \rho$). After introducing our dimensionless variables and central density and pressure expressions, we can perform a few more algebraic steps to find the **Lane-Emden Equation.**
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	\frac{\mathrm{d} P}{\mathrm{d} r} = - \frac{G M_{r} \rho}{r^{2}} \hspace{1cm} \Rightarrow \hspace{1cm} \hspace{1.4cm} \frac{r^{2}}{\rho} \frac{\mathrm{d} P}{\mathrm{d} r} &= - G M_{r} \\
 > 	\frac{\mathrm{d} }{\mathrm{d} r} \left( \frac{r^{2}}{\rho} \frac{\mathrm{d} P}{\mathrm{d} r} \right) &= - G \frac{\mathrm{d} M_{r}}{\mathrm{d} r} \\
 > 	\frac{\mathrm{d} M_{r}}{\mathrm{d} r} = 4 \pi r^{2} \rho \hspace{1cm} \Rightarrow \hspace{1cm} \frac{\mathrm{d} }{\mathrm{d} r} \left( \frac{r^{2}}{\rho} \frac{\mathrm{d} P}{\mathrm{d} r} \right) &= - 4 \pi r^{2} \rho G \\
@@ -81,7 +81,7 @@ $$
 > 	\frac{a^{2}}{r^{2}} \frac{\mathrm{d} }{\mathrm{d} r} \left( r^{2} \frac{\mathrm{d} \theta}{\mathrm{d} r} \right) &= -\theta^{\ n} \\
 > 	\xi = \frac{r}{a} \hspace{1cm} \Rightarrow \hspace{1cm} \hspace{1cm} \frac{a^{2}}{r^{2}} \frac{\mathrm{d} }{\mathrm{d} (r/a)} \left( \left(\frac{r}{a}\right)^{2} \frac{\mathrm{d} \theta}{\mathrm{d} (r/a)} \right) &= -\theta^{\ n} \\
 > 	\frac{1}{\xi^{2}} \frac{\mathrm{d} }{\mathrm{d} r} \left( \xi^{2} \frac{\mathrm{d} \theta}{\mathrm{d} \xi} \right) &= -\theta^{\ n}
-> \end{align}
+> \end{aligned}
 > $$
 
 The solutions to this equation ($\theta$) define the complete mass, radius, density and pressure profiles of a polytropic star. Analytical solutions exist for $(n = 0, 1, 5)$, and solutions have finite mass for $(n \le 5)$.

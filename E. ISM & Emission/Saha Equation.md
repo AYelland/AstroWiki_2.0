@@ -44,12 +44,12 @@ where
 > 1) The particles are in a non-relativistic regime $\implies E = \frac{p^{2}}{2 m} + m c^{2}$
 > 2) The population can be represented by [[Statistical Mechanics#Maxwell-Boltzmann|Maxwell-Boltzmann]] distribution, such that we can neglect the $\pm 1$.
 > 
-> $$\begin{align}
+> $$\begin{aligned}
 > 	n &= \int \frac{\mathrm{d} N}{\mathrm{d}^{3} x \, \mathrm{d}^{3} p} \\
 > 	&= \frac{4 \pi g}{h^{3}} \int_{0}^{\infty} p^{2} \, e^{-(E-\mu)/k_{\rm B}T} \; \mathrm{d} p \\
 > 	&= \frac{4 \pi g}{h^{3}} e^{\mu / k_{\rm B} T} e^{- m c^{2} / k_{\rm B} T} \int_{0}^{\infty} p^{2} e^{-p^{2}/2 m k_{\rm B} T}\; \mathrm{d} p \\
 > 	&= \frac{g}{h^{3}} \left( 2 \pi m k_{\rm B} T \right)^{3/2} e^{(\mu - m c^{2}) / k_{\rm B} T}
-> \end{align}$$
+> \end{aligned}$$
 > $$\exp \left[ \frac{\mu - m c^{2}}{k_{\rm B} T} \right] = \frac{1}{g} \left(\frac{n}{n_{\rm Q}}\right) \hspace{1cm} \text{where} \hspace{1cm} n_{\rm Q} \equiv \left(\frac{2 \pi mk_{\rm B} T}{h^{2}}\right)^{3/2}$$
 > 
 > Here, we define the quantum density ($n_{\rm Q}$). It is directly correlated with the thermal DeBroglie wavelength ($\lambda$), such that we can use it to determine with degeneracy effects become important.
@@ -92,11 +92,11 @@ where
 If only the first excited state matters and $r$ represents the ground state, then $n_1 = n_e$ and defining the total non-electron density $n = n_0 + n_1$ we have $$\frac{n_{e}^{2}}{n - n_{e}} = \frac{2}{\lambda^{3}} \frac{g_{1}}{g_{0}} \, \exp \left[-\frac{\chi_{0}}{k_{\rm B} T}\right]$$for first ionization energy $\chi_{0}$.
 
 On the degeneracy of states $g$, here is a quick reference table:
-$$\begin{align}
+$$\begin{aligned}
 \text{ionization of hydrogen:} \quad \chi_{0} = 13.54 \; {\rm eV}, \quad g_{e} \, g_{i+1} / g_{i} = 1 \\
 \text{first ionization of helium:} \quad \chi_{0} = 24.48 \; {\rm eV}, \quad g_{e} \, g_{i+1} / g_{i} = 4 \\
 \text{second ionization of helium:} \quad \chi_{1} = 54.17 \; {\rm eV}, \quad g_{e} \, g_{i+1} / g_{i} = 1
-\end{align}$$
+\end{aligned}$$
 ^degeneracies
 
 **Limitations:**

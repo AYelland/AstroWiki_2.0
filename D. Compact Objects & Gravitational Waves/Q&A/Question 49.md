@@ -31,12 +31,12 @@ $$
 > 
 > The viscous shear stress (force in $\varphi$ direction, per unit area in $r$ direction) is directly proportional to pressure.
 > $$
-> \begin{align}
+> \begin{aligned}
 > 	\left| T_{r\varphi} \right| &= \rho \nu r \left| \frac{\mathrm{d} \Omega}{\mathrm{d} r} \right| \\
 > 	&= \rho \nu r \left| \frac{\mathrm{d} }{\mathrm{d} r} \left( \sqrt{ \frac{G M}{r^{3/2}}} \right) \right| \\
 > 	&= \frac{3 \rho \nu r \sqrt{G M}}{2 r^{5/2}} \\
 > 	&= \frac{3}{2} \rho \nu \Omega
-> \end{align}
+> \end{aligned}
 > $$
 > Combining with the vertical pressure balance...
 > $$\frac{\mathrm{d} P}{\mathrm{d} z} = - \Omega^{2} z \rho$$

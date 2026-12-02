@@ -16,7 +16,7 @@ Explain the steps that you would take to show that both the orbital period and t
 
 We compare the general area of ellipse ($A = \pi a b$) and the constant rate of change of the area ($\frac{\mathrm{d} A}{\mathrm{d} t}$). Similar to before, we have to apply the same result from [[Kepler's Laws of Planetary Motion#Kepler's 1st Law|Kepler's 1st Law]] 
 $$
-\begin{align}
+\begin{aligned}
 	\pi a b &= \int_{0}^{P} \left( \frac{\mathrm{d} A}{\mathrm{d} t} \right) \; \mathrm{d} t
 		\hspace{1.4cm}
 		\textcolor{gray}{\left[ b = a \sqrt{1 - \varepsilon^{2}} \right]} \\
@@ -28,7 +28,7 @@ $$
 	\pi a^{2}\sqrt{1 - \varepsilon^{2}} &= \frac{P}{2} \sqrt{G M a (1 - \varepsilon^{2})} \\
 	\\
 	P^{2} &= \frac{4 \pi^{2} a^{3}}{G M} \hspace{1cm} \Rightarrow \hspace{1cm} \boxed{ \;P^{2} \propto a^{3} \;}
-\end{align}
+\end{aligned}
 $$
 *(This is just the proof of [[Kepler's Laws of Planetary Motion#Kepler's 3rd Law|Kepler's 3rd Law]].)*
 

@@ -40,13 +40,13 @@ aliases:
 > [!bonus]-
 > **What is the approximate maximum/minimum $\ce{[Fe/H]}$ [[Metallicity|metallicity]] that a Population II star can have?**
 > $$
-> \begin{align}
+> \begin{aligned}
 > \log_{10} \left({\frac {N_{\mathrm {Fe}}}{N_{\mathrm {H}}}}\right) = \log_{10} \varepsilon ({\rm Fe}) - \underbrace{\log_{10} \varepsilon ({\rm H})}_{= \ 12} \hspace{1cm} \text{where} \hspace{1cm} 
 > \begin{aligned}
 > 	&N_{\rm Fe} = \ce{Fe} \text{ atoms per unit of volume} \\
 > 	&N_{\rm H} = \ce{H} \text{ atoms per unit of volume}
 > \end{aligned}
-> \end{align}
+> \end{aligned}
 > $$
 > Take the mass of a typical star forming cloud to be $10^{5} \, M_{\odot}$ and made of pure hydrogen gas (Bromm et al. 2013). (Recall: $M_{\odot} \simeq 2 \times 10^{30} \, {\rm kg}$ and $m_{\rm H} = m_{\rm p} \simeq 1.674 \times 10^{-27} \, {\rm kg}$)
 > $$

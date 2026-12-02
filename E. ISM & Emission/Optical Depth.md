@@ -24,10 +24,10 @@ aliases:
 ## Mean Free Path
 
 $$l = \frac{1}{n \sigma} \hspace{1cm} \text{where} \hspace{1cm} 
-\begin{align}
+\begin{aligned}
 	n &\equiv \text{number (volume) density} \\
 	\sigma &\equiv \text{scattering cross sectional area} \\
-\end{align}$$
+\end{aligned}$$
 
 The **Mean Free Path** is the scale length for a scattering process. For a material of size $L$, the probability of a particle scattering while traveling some distance ($\mathrm{d} x$)...
 

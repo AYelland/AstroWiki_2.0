@@ -9,10 +9,10 @@ The exact numbers of masses below are not known; however, there seems to be cons
 | Initial Mass ($M_{\odot}$) | End State                                                                | Final Mass ($M_{\odot}$) |
 | :------------------------: | ------------------------------------------------------------------------ | :----------------------: |
 |      $\lesssim 0.05$       | [[Planetary Classes\|Planet]]                                            |          (same)          |
-|       $0.05 - 0.08$        | [[Stellar Classes#Brown Dwarf|Brown Dwarf]]                                          |          (same)          |
-|        $0.08 - 0.5$        | [[Stellar Classes#Red Dwarf|Red Dwarf]]                                            |          (same)          |
-|        $0.5 - 0.8$         | [[Stellar Classes#Main Sequence|Main Sequence]]                                        |          (same)          |
-|         $0.8 - 8$          | [[Stellar Classes#White Dwarf|White Dwarf]] (maybe [[Stellar Classes#Black Dwarf|Black Dwarf]]?) |        $0.4 - 1$         |
+|       $0.05 - 0.08$        | [[Stellar Classes#Brown Dwarf\|Brown Dwarf]]                                          |          (same)          |
+|        $0.08 - 0.5$        | [[Stellar Classes#Red Dwarf\|Red Dwarf]]                                            |          (same)          |
+|        $0.5 - 0.8$         | [[Stellar Classes#Main Sequence\|Main Sequence]]                                        |          (same)          |
+|         $0.8 - 8$          | [[Stellar Classes#White Dwarf\|White Dwarf]] (maybe [[Stellar Classes#Black Dwarf\|Black Dwarf]]?) |        $0.4 - 1$         |
 |          $8 - 20$          | [[Neutron Star]]                                                         |         $1 - 3$          |
 |        $\gtrsim 20$        | [[Black Hole]]                                                           |       $\gtrsim 3$        |
 

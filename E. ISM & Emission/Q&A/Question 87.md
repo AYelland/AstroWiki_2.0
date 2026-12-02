@@ -14,10 +14,10 @@ $$
 
 The **extinction of light** ($A_{\lambda}$) can be defined as the different in [[Magnitude#Apparent Magnitude|apparent magnitude]] from the emitted/incident flux ($F_{\rm 0}$) and the observed flux at a distance $d$ ($F_{d}$).
 
-$$\begin{align}
+$$\begin{aligned}
 	A_{\nu} \equiv \underbrace{m_{\nu,d} - m_{\nu,0}}_{\Delta m_{\nu}} = -2.5 \log_{10} \left(\frac{F_{\nu,d}}{F_{\nu,0}}\right) = -2.5 \log_{10} \left( e^{-\tau_{\nu}} \right) &= 2.5 \,\tau_{\nu} \log_{10} (e) \simeq \tau_{\nu}\\
 	&= 2.5 \left( n \sigma d \right)\log _{10}(e)
-\end{align}$$
+\end{aligned}$$
 
 Here, we choose to write ($n\sigma d$) instead of ($N\sigma$) for the [[Optical Depth#Optical Depth|optical depth]] because we are interested in getting a volume density (not a column density) while also assuming the material is uniform over the distance $d$. 
 

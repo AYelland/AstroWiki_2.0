@@ -159,14 +159,14 @@ For a self-gravitating isothermal gas sphere ($T = \text{const}$), we will utili
    This is motivated by the known solutions of the Laplacian Equation (homogeneous Poisson Equation). There could also be some correlation with the [[Polytropes|polytropic EoS]] and the [[Polytropes#Lane-Emden Equation|Lane-Emden Equation]] as well, given they source from similar assumptions.
    
    From this, our differential equation becomes:
-   $$\begin{align}
+   $$\begin{aligned}
 	   \frac{\mathrm{d} }{\mathrm{d} r} \left[ r^{2} \frac{\mathrm{d} \ln \rho}{\mathrm{d} r} \right] &= -\frac{G}{\sigma^{2}} \left( 4 \pi r^{2} \rho \right) \\
 	   \frac{1}{r^{2}} \frac{\mathrm{d} }{\mathrm{d} r} \left[ r^{2} \frac{\mathrm{d} \ln \rho}{\mathrm{d} r} \right] &= -\left(\frac{4 \pi G}{\sigma^{2}}\right) \rho \\
 	   \frac{1}{r^{2}} \frac{\mathrm{d} }{\mathrm{d} r} \left[ r^{2} \frac{\mathrm{d} \ln \left( \rho_{0} r^{-\alpha} \right)}{\mathrm{d} r} \right] &= -\left(\frac{4 \pi G}{\sigma^{2}}\right) \left( \rho_{0} r^{-\alpha} \right) \\
 	   \frac{1}{r^{2}} \frac{\mathrm{d} }{\mathrm{d} r} \left[ r^{2} \left(\frac{- \alpha \rho_{0} r^{-\alpha-1}}{\rho_{0} r^{-\alpha}}\right) \right] &= -\left(\frac{4 \pi G \rho_{0}}{\sigma^{2}}\right) \,r^{-\alpha} \\
 	   \frac{1}{r^{2}} \frac{\mathrm{d} }{\mathrm{d} r} \left[ - \alpha r \right] &= -\left(\frac{4 \pi G \rho_{0}}{\sigma^{2}}\right) \,r^{-\alpha} \\
 	   - \frac{\alpha}{r^{2}}  &= -\left(\frac{4 \pi G \rho_{0}}{\sigma^{2}}\right) \,r^{-\alpha} \hspace{1cm} \Rightarrow \hspace{1cm} \alpha = 2
-   \end{align}$$
+   \end{aligned}$$
    By matching powers of $r$, we find that $\alpha = 2$. Thus, the central density of the isothermal sphere is defined, and the density profile is in terms of the velocity dispersion.
    $$\rho_{0} = \frac{\alpha \sigma^{2}}{4 \pi G} = \frac{\sigma^{2}}{2 \pi G} \hspace{1cm} \Rightarrow \hspace{1cm} \boxed{ \; \rho(r) = \rho_{0} r^{-2} = \frac{\sigma^{2}}{2 \pi r^{2} G} \;}$$
 
